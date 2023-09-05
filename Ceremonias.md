@@ -3,12 +3,13 @@ En el presente espacio se detallarán las ceremonias scrum realizadas, entendien
 Cabe destacar, que, habiendo evaluado el timebox de las reuniones, así como su contenido y complejidad, se ha resuelto implementar WhatsApp para la realización de cada daily (pero 1 vez a la semana hacerlo via Zoom) y Zoom para llevar adelante los procesos de Sprint Planning, Sprint Review, Sprint Refinement y Sprint Retrospective. A continuación, se brinda el detalle de la totalidad de las reuniones realizadas.
 
 ## Sprint Planning 0 
-### REGISTRO
+**REGISTRO**
+
 **Fecha**:  xx/xx/xxxx -
 **Horario**:  xx:xxhs -
 **Duración**:  x:xxhs
 
-### TEMAS DESARROLLADOS
+**TEMAS DESARROLLADOS**
 - Tema 1
 - Tema 2
 - Tema 3
