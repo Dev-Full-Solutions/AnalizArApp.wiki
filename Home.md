@@ -10,3 +10,16 @@ En nuestro rincón del mundo, reunimos a un equipo excepcional de profesionales 
 Nuestras raíces están en Córdoba, pero gracias a la magia de Internet, nuestro alcance es global. ¿Listo para llevar tu negocio al siguiente nivel? ¡Nosotros también lo estamos! Conéctate con nosotros y descubrí cómo podemos ayudarte a alcanzar tus metas, sin importar dónde te encuentres.
 En un mundo digital en constante evolución, la innovación es clave, y estamos aquí para ser tus aliados en este emocionante viaje tecnológico.
 ¡Estamos ansiosos por conocerte y llevar tu visión al mundo digital!
+
+## Equipo de trabajo
+
+* Donamaría, Julián
+* Morales, Aníbal E.
+* Morales, Christopher
+* Peralta, Katerinne F.
+* Ponce de Leon, Diego A.
+* Pozzo, Carlos D. 
+* Rodríguez, Laura C.
+* Velázquez, Noemí A.
+* Zalazar, María N.
+
