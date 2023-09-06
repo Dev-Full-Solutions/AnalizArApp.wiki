@@ -38,6 +38,13 @@ En línea con su compromiso continuo con la excelencia, el nuevo objetivo de Sav
 
 Este representa el siguiente paso en nuestro viaje con Save Energy. Estamos dedicados a la mejora constante y a la satisfacción de nuestros usuarios. Estamos seguros de que esta aplicación móvil mejorará su experiencia y hará que el análisis de consumo eléctrico sea más accesible y beneficioso que nunca.
 
+## Perspectiva del Producto: AnalizAr App - Analizador de Consumo Eléctrico 
+
+En el marco del desarrollo de la aplicación AnalizAr App, hemos tenido el gusto de llevar a cabo diálogos enriquecedores con nuestros Stakeholders, representantes de la empresa SaveEnergy. Estos encuentros han sido guiados por una perspectiva centrada en la colaboración y feedback continuo.
+Nuestra prioridad ha sido la comprensión profunda de las necesidades y aspiraciones de quienes formarán parte fundamental de este proyecto. A través de entrevistas, sesiones de retroalimentación y técnicas de design thinking, hemos profundizado en sus intereses.
+En consonancia con nuestro compromiso de agilidad y adaptación continua, hemos adoptado la metodología Scrum para gestionar el desarrollo de la aplicación. Consideramos que este enfoque ágil nos permitirá una gestión eficiente de los requerimientos en ciclos cortos de desarrollo, facilitando la rápida incorporación de retroalimentación y ajustes según las necesidades cambiantes de los usuarios.
+Durante nuestras entrevistas con los clientes potenciales, hemos identificado una creciente demanda por una solución que les permita comprender y controlar su consumo eléctrico de manera más eficiente. Tanto para uso doméstico como comercial, nuestros Stakeholders expresaron la necesidad de una aplicación que les brinde información detallada y en tiempo real sobre su consumo energético.
+
 ## Misión de AnalizAr App
 
 Su misión es proporcionar una solución líder en el mercado que revolucione la gestión y comprensión del consumo eléctrico. Se compromete a:
