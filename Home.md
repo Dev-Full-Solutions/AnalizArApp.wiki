@@ -38,5 +38,16 @@ En línea con su compromiso continuo con la excelencia, el nuevo objetivo de Sav
 
 Este representa el siguiente paso en nuestro viaje con Save Energy. Estamos dedicados a la mejora constante y a la satisfacción de nuestros usuarios. Estamos seguros de que esta aplicación móvil mejorará su experiencia y hará que el análisis de consumo eléctrico sea más accesible y beneficioso que nunca.
 
+## Misión de AnalizAr App
+
+Su misión es proporcionar una solución líder en el mercado que revolucione la gestión y comprensión del consumo eléctrico. Se compromete a:
+Proporcionar a los usuarios acceso inmediato a datos precisos y prácticos sobre el consumo eléctrico, promoviendo la toma de decisiones informadas y la eficiencia energética.
+Empoderar a los usuarios mediante herramientas avanzadas que les permitan identificar oportunidades de ahorro de energía y reducción de costos.
+Contribuir activamente a la sostenibilidad ambiental promoviendo prácticas de consumo eléctrico más responsables.
+Garantizar una experiencia de usuario excepcional al integrar la aplicación de manera eficiente con las plataformas existentes, brindando soporte constante y ofreciendo actualizaciones que mejoran continuamente la aplicación.
+Colaborar estrechamente con los clientes y socios para innovar de manera constante y adaptarse a las cambiantes necesidades del mercado y las tecnologías emergentes.
+
+Como equipo de desarrollo de Dev Full Solutions, estamos comprometidos con la mejora constante y la excelencia en la entrega de nuestra solución, trabajando en estrecha colaboración con nuestros usuarios y stakeholders para lograr un impacto positivo en sus vidas y en el mundo que compartimos.
+
 
 
