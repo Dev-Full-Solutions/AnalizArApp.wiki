@@ -29,3 +29,7 @@ Cabe destacar, que, habiendo evaluado el timebox de las reuniones, así como su 
   5. Como el modelo de negocio de AnalizAr es la comercialización de medidores inteligentes (SPA) y la suscripción de los planes disponibles (SPA), la aplicación móvil habilitará el inicio de la gestión comercial o la gestión de sus productos y/o servicios, desde "Mi perfil".
 
 ***
+
+## Retrospective
+**Fecha**:  06/09/2023
+https://ideaboardz.com/for/Sprint1/4511405
