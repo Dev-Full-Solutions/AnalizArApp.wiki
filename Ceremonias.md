@@ -28,9 +28,6 @@ Cabe destacar, que, habiendo evaluado el timebox de las reuniones, así como su 
   4. La aplicación ofrecerá una Demo del producto y sus funcionalidades mediante un Slide para que, aquellos usuarios que navegando se encuentren con nuestra App, puedan conocer sus beneficios y funcionalidades buscando iniciar el proceso de marketing y el embudo de ventas para captarlos como futuros usuarios de AnalizAr.
   5. Como el modelo de negocio de AnalizAr es la comercialización de medidores inteligentes (SPA) y la suscripción de los planes disponibles (SPA), la aplicación móvil habilitará el inicio de la gestión comercial o la gestión de sus productos y/o servicios, desde "Mi perfil".
 
-## Enlace al IEE830 
-https://docs.google.com/document/d/1sZKVNIKE5dYe3QRtJX3Nwi3_sy9f2rOg/edit?usp=sharing&ouid=102777256906378739995&rtpof=true&sd=true
-
 ## Retrospective
 
 **Fecha**:  06/09/2023
