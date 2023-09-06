@@ -5,13 +5,27 @@ Cabe destacar, que, habiendo evaluado el timebox de las reuniones, así como su 
 ## Sprint Planning 0 
 **REGISTRO**
 
-**Fecha**:  xx/xx/xxxx -
-**Horario**:  xx:xxhs -
-**Duración**:  x:xxhs
+**Fecha**:  26/08/2023 -
+**Horario**:  10:00hs -
+**Duración**:  1:00hs
 
 **TEMAS DESARROLLADOS**
-- Tema 1
-- Tema 2
-- Tema 3
+- Análisis y Diseño de la Aplicación Móvil a Desarrollar: Decidimos basar el desarrollo de la app móvil en el consumo eléctrico de los usuarios y evitar el tema de los costos por la complejidad de esquema nacional.
+- Definición de los Requerimientos de Software: Trabajamos sobre la idea de Noemí respecto de la funcionalidad de la App hacia los Usuarios (Alertas, Posibilidad de tomar acciones remotas... ) Jano, Christopher y Noemí van a conformar un mini grupo de desarrollo para elaborar la propuesta en 2 o 3 niveles (MPV, Estándar y Óptimo) y proponerlo en el encuentro sincrónico del miércoles con la profe Viviana.
+- Herramientas a Utilizar para las Comunicaciones del Equipo: Trello, ZOOM, Drive, WhatsApp, GitHub y Figma/Photoshop/Canva
+
+**REGISTRO**
+
+**Fecha**:  03/09/2023 -
+**Horario**:  16:00hs -
+**Duración**:  1:30hs
+
+**TEMAS DESARROLLADOS**
+- Análisis y definición de los requerimientos recabados en la semana para presentarlos en el encuentro sincrónico del miércoles 06/09:
+  1. La aplicación debe tener la funcionalidad de login para los usuarios registrados de AnalizAr.(La primer entrega del MVP habilitará esta funcionalidad con un sistema de validación simple. Al finalizar el proyecto, el sistema deberá ejecutar una validación de 2 factores)
+  2. El desarrollo deberá contemplar la opción de descarga de la misma desde el sitio web o la SPA. (Nos surgió la duda sobre si en ésta módulo de desarrollo móvil debemos encarar desarrollos de módulos anteriores o, simplemente, contemplarlo y asentarlo como a cargo del equipo que tenga a cargo la gestión de ese proyecto)
+  3. La aplicación accederá a los datos almacenados en la DB creada en MySQL en el proyecto de desarrollo de la SPA de AnalizAr. (Nos surgió la duda sobre esta determinación es correcta. En caso de serla, cómo se accede y gestiona la misma. En caso contrario, si debemos crear una nueva DB y cómo gestionarla)
+  4. La aplicación ofrecerá una Demo del producto y sus funcionalidades mediante un Slide para que, aquellos usuarios que navegando se encuentren con nuestra App, puedan conocer sus beneficios y funcionalidades buscando iniciar el proceso de marketing y el embudo de ventas para captarlos como futuros usuarios de AnalizAr.
+  5. Como el modelo de negocio de AnalizAr es la comercialización de medidores inteligentes (SPA) y la suscripción de los planes disponibles (SPA), la aplicación móvil habilitará el inicio de la gestión comercial o la gestión de sus productos y/o servicios, desde "Mi perfil".
 
 ***
