@@ -47,6 +47,12 @@ En consonancia con nuestro compromiso de agilidad y adaptación continua, hemos 
 
 Durante nuestras entrevistas con los clientes potenciales, hemos identificado una creciente demanda por una solución que les permita comprender y controlar su consumo eléctrico de manera más eficiente. Tanto para uso doméstico como comercial, nuestros Stakeholders expresaron la necesidad de una aplicación que les brinde información detallada y en tiempo real sobre su consumo energético.
 
+##Las principales expectativas de nuestros clientes Incluyen:
+Comodidad y accesibilidad: desean tener acceso rápido y sencillo a los datos de consumo eléctrico en la palma de su mano, en cualquier momento y lugar.
+Análisis detallado: quieren una herramienta que ofrezca un análisis detallado de su consumo, con gráficos y estadísticas claras que les ayuden a tomar decisiones informadas.
+Ahorro de energía y costos: buscan reducir sus gastos de energía y contribuir al cuidado del medioambiente. Para lograr esto, necesitan una aplicación que les ayude a identificar áreas de mejora en su consumo eléctrico.
+Integración con ecosistema externo: dado que la empresa ya cuenta con una plataforma web de comercio electrónico, nuestros Stakeholders desean que la aplicación se integre perfectamente con esta plataforma para una experiencia unificada y sin fisuras.
+
 
 ## Misión de AnalizAr App
 
