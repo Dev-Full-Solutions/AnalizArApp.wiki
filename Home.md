@@ -48,17 +48,26 @@ En consonancia con nuestro compromiso de agilidad y adaptación continua, hemos 
 Durante nuestras entrevistas con los clientes potenciales, hemos identificado una creciente demanda por una solución que les permita comprender y controlar su consumo eléctrico de manera más eficiente. Tanto para uso doméstico como comercial, nuestros Stakeholders expresaron la necesidad de una aplicación que les brinde información detallada y en tiempo real sobre su consumo energético.
 
 ## Las principales expectativas de nuestros clientes Incluyen:
+
 Comodidad y accesibilidad: desean tener acceso rápido y sencillo a los datos de consumo eléctrico en la palma de su mano, en cualquier momento y lugar.
 Análisis detallado: quieren una herramienta que ofrezca un análisis detallado de su consumo, con gráficos y estadísticas claras que les ayuden a tomar decisiones informadas.
+
 Ahorro de energía y costos: buscan reducir sus gastos de energía y contribuir al cuidado del medioambiente. Para lograr esto, necesitan una aplicación que les ayude a identificar áreas de mejora en su consumo eléctrico.
+
 Integración con ecosistema externo: dado que la empresa ya cuenta con una plataforma web de comercio electrónico, nuestros Stakeholders desean que la aplicación se integre perfectamente con esta plataforma para una experiencia unificada y sin fisuras.
+
 A través de este diálogo constante, hemos identificado un conjunto de características esenciales que guiarán el diseño y desarrollo de la aplicación. Estas incluyen como requisitos mínimos: 
+
+
 1) La funcionalidad de login para los usuarios registrados. En primera instancia, con un sistema de validación simple. En tanto, al finalizar el proyecto, el sistema debería ejecutar una validación de 2 factores.
 2) El desarrollo deberá contemplar la opción de descarga de la aplicación desde el sitio web del producto AnalizAr.
 3) La aplicación accederá a los datos almacenados en la base de datos creada en MySQL en el proyecto del ecommerce de AnalizAr.
 4) La aplicación ofrecerá una Demo del producto y sus funcionalidades mediante un Slide para que los usuarios puedan conocer sus beneficios y funcionalidades.
 5) Como el modelo de negocio de la empresa AnalizAr es la comercialización de medidores inteligentes y la suscripción de los planes disponibles, la aplicación móvil habilitará el inicio de la gestión comercial o la gestión de sus productos y/o servicios, desde el apartado "Mi perfil".
 6) Se deberá mantener una coherencia de marca en relación al producto AnalizAr, conservando la identidad y el estilo, tipografía y paleta de colores.
+
+## Vision de AnalizAr App 
+Se visualiza como líder en la revolución energética, empoderando a individuos y empresas para tomar el control de su consumo eléctrico y contribuir a un futuro más sostenible. Su visión es crear un mundo donde cada usuario tenga acceso sencillo y oportuno a información precisa sobre su consumo energético, impulsando un cambio significativo en la manera en que se utiliza la electricidad.
 
 ## Misión de AnalizAr App
 
@@ -74,6 +83,5 @@ Colaborar estrechamente con los clientes y socios para innovar de manera constan
 
 Como equipo de desarrollo de Dev Full Solutions, estamos comprometidos con la mejora constante y la excelencia en la entrega de nuestra solución, trabajando en estrecha colaboración con nuestros usuarios y stakeholders para lograr un impacto positivo en sus vidas y en el mundo que compartimos.
 
-## Vision de AnalizAr App 
-Se visualiza como líder en la revolución energética, empoderando a individuos y empresas para tomar el control de su consumo eléctrico y contribuir a un futuro más sostenible. Su visión es crear un mundo donde cada usuario tenga acceso sencillo y oportuno a información precisa sobre su consumo energético, impulsando un cambio significativo en la manera en que se utiliza la electricidad.
+
 
