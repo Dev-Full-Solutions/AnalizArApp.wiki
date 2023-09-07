@@ -10,11 +10,12 @@ Cabe destacar, que, habiendo evaluado el timebox de las reuniones, así como su 
 **Duración**:  1:00hs
 
 **TEMAS DESARROLLADOS**
-- Análisis y Diseño de la Aplicación Móvil a Desarrollar: Decidimos basar el desarrollo de una aplicación móvil con sistema operativo Android en el consumo eléctrico de los usuarios. La propuesta sería de enorme utilidad al momento de controlar los consumos en un contexto, a nivel nacional, de constantes incrementos en los costos de los servicios de energía eléctrica.
+- Análisis y Diseño de la Aplicación Móvil a Desarrollar: Decidimos basar el desarrollo de una aplicación móvil con sistema operativo Android para analizar el consumo eléctrico de los usuarios. La propuesta sería de enorme utilidad al momento de controlar los consumos en un contexto, a nivel nacional, de constantes incrementos en los costos de los servicios de energía eléctrica.
 
-- Definición de los Requerimientos de Software: Trabajamos respecto de las funcionalidades que debería tener la aplicación, enfocándonos en las necesidades de los potenciales usuarios.  Las principales propuestas fueron: la generación de alertas, la posibilidad de tomar acciones remotas, entre otras cuestiones.  De este modo, se evaluaron las propuestas de todos los integrantes del equipo para, posteriormente,  proponerlo en el encuentro sincrónico más próximo y planteárselo a la docente que nos fue asignada como Product Owner.
+- Definición de los Requerimientos de Software: Trabajamos acerca de las funcionalidades que debería tener la aplicación, enfocándonos en las necesidades de los potenciales usuarios.  
+Las principales propuestas fueron: la generación de alertas, la posibilidad de tomar acciones remotas, entre otras cuestiones.  De este modo, se evaluaron las propuestas de todos los integrantes del equipo para, posteriormente,  proponerlo en el encuentro sincrónico más próximo y planteárselo a la docente que nos fue asignada como Product Owner.
 
-- Herramientas a Utilizar para las Comunicaciones del Equipo: Se propusieron y evaluaron los beneficios y posibles usos de herramientas como Trello, ZOOM, Drive, WhatsApp, GitHub y Figma/Photoshop/Canva
+- Herramientas a Utilizar para las Comunicaciones del Equipo: Se propusieron y evaluaron los beneficios y posibles usos de herramientas como Trello, Zoom, Drive, WhatsApp, GitHub y Figma/Photoshop/Canva.
 
 **REGISTRO**
 
