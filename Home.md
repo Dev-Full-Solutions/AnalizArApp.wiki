@@ -52,7 +52,13 @@ Comodidad y accesibilidad: desean tener acceso rápido y sencillo a los datos de
 Análisis detallado: quieren una herramienta que ofrezca un análisis detallado de su consumo, con gráficos y estadísticas claras que les ayuden a tomar decisiones informadas.
 Ahorro de energía y costos: buscan reducir sus gastos de energía y contribuir al cuidado del medioambiente. Para lograr esto, necesitan una aplicación que les ayude a identificar áreas de mejora en su consumo eléctrico.
 Integración con ecosistema externo: dado que la empresa ya cuenta con una plataforma web de comercio electrónico, nuestros Stakeholders desean que la aplicación se integre perfectamente con esta plataforma para una experiencia unificada y sin fisuras.
-
+A través de este diálogo constante, hemos identificado un conjunto de características esenciales que guiarán el diseño y desarrollo de la aplicación. Estas incluyen como requisitos mínimos: 
+1) La funcionalidad de login para los usuarios registrados. En primera instancia, con un sistema de validación simple. En tanto, al finalizar el proyecto, el sistema debería ejecutar una validación de 2 factores.
+2) El desarrollo deberá contemplar la opción de descarga de la aplicación desde el sitio web del producto AnalizAr.
+3) La aplicación accederá a los datos almacenados en la base de datos creada en MySQL en el proyecto del ecommerce de AnalizAr.
+4) La aplicación ofrecerá una Demo del producto y sus funcionalidades mediante un Slide para que los usuarios puedan conocer sus beneficios y funcionalidades.
+5) Como el modelo de negocio de la empresa AnalizAr es la comercialización de medidores inteligentes y la suscripción de los planes disponibles, la aplicación móvil habilitará el inicio de la gestión comercial o la gestión de sus productos y/o servicios, desde el apartado "Mi perfil".
+6) Se deberá mantener una coherencia de marca en relación al producto AnalizAr, conservando la identidad y el estilo, tipografía y paleta de colores.
 
 ## Misión de AnalizAr App
 
