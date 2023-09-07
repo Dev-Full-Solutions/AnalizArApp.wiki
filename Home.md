@@ -66,6 +66,25 @@ A través de este diálogo constante, hemos identificado un conjunto de caracter
 5) Como el modelo de negocio de la empresa AnalizAr es la comercialización de medidores inteligentes y la suscripción de los planes disponibles, la aplicación móvil habilitará el inicio de la gestión comercial o la gestión de sus productos y/o servicios, desde el apartado "Mi perfil".
 6) Se deberá mantener una coherencia de marca en relación al producto AnalizAr, conservando la identidad y el estilo, tipografía y paleta de colores.
 
+## Requerimientos funcionales
+
+Requerimientos funcionales
+1) Tiempo de respuesta, la aplicación responde a las acciones del usuario en un tiempo razonable.
+2) Autenticación y autorización, la aplicación proporciona un sistema de autenticación seguro y garantiza que los usuarios solo puedan acceder a las funciones y datos apropiados.
+3) Facilidad de uso, la aplicación es intuitiva y fácil de usar, con una interfaz de usuario amigable.
+
+4) Disponibilidad, la aplicación estará disponible y funcionando en la medida de lo posible, minimizando el tiempo de inactividad no planificado.
+5) Facilidad de mantenimiento, es fácil de actualizar y mantener con nuevas características y correcciones de errores.
+6) Escabilidad, poder escalar para manejar un mayor volumen de usuarios y datos a medida que crece la aplicación.
+7) Cumplimiento de estándares de diseño, seguir pautas de diseño específicas para la plataforma móvil y así brindar una experiencia de usuario coherente. Esto implica implica conservar la identidad de la marca, el estilo de diseño, la tipografía y la paleta de colores en la aplicación móvil.
+
+Solución propuesta – AnalizAr App:
+Para abordar estas expectativas, desarrollaremos una aplicación nativa con sistema operativo Android, en Java que combina la potencia y versatilidad de este lenguaje con la simplicidad y la accesibilidad que los usuarios desean. La aplicación ofrecerá:
+
+Visualización en tiempo real: los usuarios podrán ver su consumo eléctrico en tiempo real, lo que les permitirá tomar medidas inmediatas para optimizar su uso de energía.
+Información detallada: ofrecer gráficos y estadísticas detalladas que permitan a los usuarios analizar su consumo a lo largo del tiempo y en diferentes categorías.
+Integración efectiva:la aplicación se integrará sin problemas con la plataforma web de comercio electrónico de la empresa, brindando a los clientes una experiencia de usuario fluida y consistente.
+
 ## Vision de AnalizAr App 
 Se visualiza como líder en la revolución energética, empoderando a individuos y empresas para tomar el control de su consumo eléctrico y contribuir a un futuro más sostenible. Su visión es crear un mundo donde cada usuario tenga acceso sencillo y oportuno a información precisa sobre su consumo energético, impulsando un cambio significativo en la manera en que se utiliza la electricidad.
 
