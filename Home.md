@@ -42,16 +42,22 @@ Este representa el siguiente paso en nuestro viaje con Save Energy. Estamos dedi
 
 En el marco del desarrollo de la aplicación AnalizAr App, hemos tenido el gusto de llevar a cabo diálogos enriquecedores con nuestros Stakeholders, representantes de la empresa SaveEnergy. Estos encuentros han sido guiados por una perspectiva centrada en la colaboración y feedback continuo.
 Nuestra prioridad ha sido la comprensión profunda de las necesidades y aspiraciones de quienes formarán parte fundamental de este proyecto. A través de entrevistas, sesiones de retroalimentación y técnicas de design thinking, hemos profundizado en sus intereses.
+
 En consonancia con nuestro compromiso de agilidad y adaptación continua, hemos adoptado la metodología Scrum para gestionar el desarrollo de la aplicación. Consideramos que este enfoque ágil nos permitirá una gestión eficiente de los requerimientos en ciclos cortos de desarrollo, facilitando la rápida incorporación de retroalimentación y ajustes según las necesidades cambiantes de los usuarios.
+
 Durante nuestras entrevistas con los clientes potenciales, hemos identificado una creciente demanda por una solución que les permita comprender y controlar su consumo eléctrico de manera más eficiente. Tanto para uso doméstico como comercial, nuestros Stakeholders expresaron la necesidad de una aplicación que les brinde información detallada y en tiempo real sobre su consumo energético.
+
 
 ## Misión de AnalizAr App
 
 Su misión es proporcionar una solución líder en el mercado que revolucione la gestión y comprensión del consumo eléctrico. Se compromete a:
 Proporcionar a los usuarios acceso inmediato a datos precisos y prácticos sobre el consumo eléctrico, promoviendo la toma de decisiones informadas y la eficiencia energética.
+
 Empoderar a los usuarios mediante herramientas avanzadas que les permitan identificar oportunidades de ahorro de energía y reducción de costos.
 Contribuir activamente a la sostenibilidad ambiental promoviendo prácticas de consumo eléctrico más responsables.
+
 Garantizar una experiencia de usuario excepcional al integrar la aplicación de manera eficiente con las plataformas existentes, brindando soporte constante y ofreciendo actualizaciones que mejoran continuamente la aplicación.
+
 Colaborar estrechamente con los clientes y socios para innovar de manera constante y adaptarse a las cambiantes necesidades del mercado y las tecnologías emergentes.
 
 Como equipo de desarrollo de Dev Full Solutions, estamos comprometidos con la mejora constante y la excelencia en la entrega de nuestra solución, trabajando en estrecha colaboración con nuestros usuarios y stakeholders para lograr un impacto positivo en sus vidas y en el mundo que compartimos.
