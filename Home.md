@@ -68,5 +68,6 @@ Colaborar estrechamente con los clientes y socios para innovar de manera constan
 
 Como equipo de desarrollo de Dev Full Solutions, estamos comprometidos con la mejora constante y la excelencia en la entrega de nuestra solución, trabajando en estrecha colaboración con nuestros usuarios y stakeholders para lograr un impacto positivo en sus vidas y en el mundo que compartimos.
 
-
+## Vision de AnalizAr App 
+Se visualiza como líder en la revolución energética, empoderando a individuos y empresas para tomar el control de su consumo eléctrico y contribuir a un futuro más sostenible. Su visión es crear un mundo donde cada usuario tenga acceso sencillo y oportuno a información precisa sobre su consumo energético, impulsando un cambio significativo en la manera en que se utiliza la electricidad.
 
