@@ -39,7 +39,7 @@ Las principales propuestas fueron: la generación de alertas, la posibilidad de 
 
 **Fecha**:  06/09/2023
 
-https://ideaboardz.com/for/Sprint1/4511405
+https://ideaboardz.com/for/Retrospective%20Sprint%200/5053971
 
 ***
 
