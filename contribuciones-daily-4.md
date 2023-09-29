@@ -33,7 +33,7 @@
 ***
 
 * Peralta, Katerinne F.
-* Contribución:
+* Contribución: Continuación de mi Activity. Creación de las Issues en GitHub, las coloque en el tablero, en el product backlog. Coloque las Tasks correspondiente a las Issues. Añadí la estimación de cada Issue mediante etiquetas.
 * Link:
 
 
