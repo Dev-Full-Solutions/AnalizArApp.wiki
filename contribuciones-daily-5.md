@@ -4,7 +4,7 @@
 
 
 * Donamaría, Julián
-* Contrubución:
+* Contribución:
 * Link:
 
 
@@ -13,7 +13,7 @@
 ***
 
 * Morales, Aníbal E.
-* Contrubución:
+* Contribución:
 * Link:
 
 
@@ -22,7 +22,7 @@
 ***
 
 * Morales, Christopher
-* Contrubución:
+* Contribución:
 * Link:
 
 
@@ -31,7 +31,7 @@
 ***
 
 * Peralta, Katerinne F.
-* Contrubución:
+* Contribución:
 * Link:
 
 
@@ -40,7 +40,7 @@
 ***
 
 * Ponce de Leon, Diego A.
-* Contrubución:
+* Contribución:
 * Link:
 
 
@@ -49,7 +49,7 @@
 ***
 
 * Pozzo, Carlos D.
-* Contrubución:
+* Contribución:
 * Link:
 
 
@@ -58,7 +58,7 @@
 ***
 
 * Rodríguez, Laura C.
-* Contrubución:
+* Contribución:
 * Link:
 
 
@@ -67,7 +67,7 @@
 ***
 
 * Velázquez, Noemí A.
-* Contrubución:
+* Contribución:
 * Link:
 
 
@@ -76,7 +76,7 @@
 ***
 
 * Zalazar, María N.
-* Contrubución:
+* Contribución:
 * Link:
 
 
