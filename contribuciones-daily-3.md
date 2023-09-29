@@ -33,7 +33,7 @@
 ***
 
 * Peralta, Katerinne F.
-* Contribución:
+* Contribución: Realización de la Activity que me corresponde hacer en Android Studio. Modificación en algunos de los iconos de la aplicación. 
 * Link:
 
 
