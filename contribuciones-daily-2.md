@@ -1,3 +1,5 @@
+**Daily 21-09-2023**
+
 Las contribuciones correspondientes a la segunda daily se encuentran en el siguiente enlace:
-* Link:
+* Link: https://ideaboardz.com/for/Daily%2021-09-2023/5067395
 
