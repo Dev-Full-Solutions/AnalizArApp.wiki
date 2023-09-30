@@ -35,11 +35,16 @@ Las principales propuestas fueron: la generación de alertas, la posibilidad de 
 
   5. Como el modelo de negocio de AnalizAr es la comercialización de medidores inteligentes (SPA) y la suscripción de los planes disponibles (SPA), la aplicación móvil habilitará el inicio de la gestión comercial o la gestión de sus productos y/o servicios, desde "Mi perfil".
 
-## Retrospective
+## Retrospectiva sprint 0
 
 **Fecha**:  06/09/2023
 
 https://ideaboardz.com/for/Retrospective%20Sprint%200/5053971
 
 ***
+## Retrospectiva sprint 2
 
+**Fecha**:  01/10/2023
+
+https://ideaboardz.com/for/Retrospectiva%20sprint%201/5079628
+***
