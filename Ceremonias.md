@@ -42,7 +42,7 @@ Las principales propuestas fueron: la generación de alertas, la posibilidad de 
 https://ideaboardz.com/for/Retrospective%20Sprint%200/5053971
 
 ***
-## Retrospectiva sprint 2
+## Retrospectiva sprint 1
 
 **Fecha**:  01/10/2023
 
