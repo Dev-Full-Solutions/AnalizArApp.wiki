@@ -60,7 +60,7 @@
 ***
 
 * Rodríguez, Laura C.
-* Contribución:
+* Contribución: Creacion de los 3 diseños del onboarding. Realizacion de la activity que me corresponde en Android Studio.
 * Link:
 
 
