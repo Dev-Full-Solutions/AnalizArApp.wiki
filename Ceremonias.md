@@ -59,6 +59,8 @@ https://ideaboardz.com/for/Retrospective%20Sprint%200/5053971
 
 - Se definió todo lo necesario para poder diseñar y dibujar los diagramas.
 
+***
+
 ## Retrospectiva sprint 1
 
 **Fecha**:  01/10/2023
