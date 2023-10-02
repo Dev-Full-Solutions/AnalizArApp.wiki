@@ -42,6 +42,23 @@ Las principales propuestas fueron: la generación de alertas, la posibilidad de 
 https://ideaboardz.com/for/Retrospective%20Sprint%200/5053971
 
 ***
+
+## Sprint Planning 1 
+**REGISTRO**
+
+**Fecha**:  16/09/2023 -
+**Horario**:  10:00hs -
+**Duración**:  2:00hs
+
+**TEMAS DESARROLLADOS**
+- Distribución de las tareas a desarrollar en el Sprint 1, todo lo que correspondía al desarrollo en Android Studio y todos los diagramas a realizar.
+
+- Se acordó ir maquetando cada pantalla de la aplicación (en el marco de todas las funcionalidades que queremos que posea la app) para poder ir diseñando las Activitys en Android Studio.
+
+- También se acordaron los estilos para la aplicación, ya sean los colores, formato del texto y tipo de formato para las imágenes e iconos.
+
+- Se definió todo lo necesario para poder diseñar y dibujar los diagramas.
+
 ## Retrospectiva sprint 1
 
 **Fecha**:  01/10/2023
