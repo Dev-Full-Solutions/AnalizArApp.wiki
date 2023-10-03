@@ -76,8 +76,8 @@
 ***
 
 * Zalazar, María N.
-* Contribución:
-* Link:
+* Contribución: Me encuentro realizando el video de presentación de nuestro producto.
+
 
 
 
