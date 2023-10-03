@@ -78,8 +78,11 @@
 ***
 
 * Zalazar, María N.
-* Contribución:
-* Link:
+* Contribución: Estuve trabajando en las pantallas de ingreso y del inicio de onboarding.
+                Creé un documento que describe la navegación de las diversas pantallas de la aplicación: https://docs.google.com/document/d/15-1uJQL5j6cbvNOW6nXaIH4tHz7MFD-S/edit
+                Actualicé el documento de navegación incorporándole modificaciones e imágenes del boceto: https://docs.google.com/document/d/1rMMQ6DvHAVQgcI2Vin_C_8KM8AybqPD2/edit
+
+
 
 
 
