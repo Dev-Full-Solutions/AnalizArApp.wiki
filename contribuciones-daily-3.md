@@ -82,8 +82,9 @@
                 Dejé registro de las primeras tres dailies que se realizaron mediante un tablero colaborativo 
                 (compartí los links en los espacios correspondientes).
                 Propuse un primer guión tentativo para el armado del video de presentación de la app:
-https://docs.google.com/document/d/1qnc8S_CZR9S_Bf6046ahBDUF5hi2Vi0i/edit?rtpof=true
-                Propuse profundizar las estimaciones: https://docs.google.com/document/d/135sqSfnlIIaBfbK7r2YQQ5hGB6Tv7cEV/edit?rtpof=true
+                https://docs.google.com/document/d/1qnc8S_CZR9S_Bf6046ahBDUF5hi2Vi0i/edit?rtpof=true
+                Propuse profundizar las estimaciones: 
+                https://docs.google.com/document/d/135sqSfnlIIaBfbK7r2YQQ5hGB6Tv7cEV/edit?rtpof=true
 
 
 
