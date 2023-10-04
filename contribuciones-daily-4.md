@@ -62,7 +62,7 @@ Finalmente inicié con el desarrollo de la activity a mi cargo "activity_contact
 ***
 
 * Rodríguez, Laura C.
-* Contribución:
+* Contribución: Cloné el repositorio remoto de nuestro proyecto en mi equipo utilizando la consola de Git. Creé mi rama personal de desarrollador "DevLauraRodriguez". Arme los 3 diseños del Onboarding que se utilizaron como imágenes definitivas (están subidas en el drive contributivo del grupo), Definí los títulos y textos que se utilizaron en las 3 pantallas. Tenia a cargo la activity "Onboarding 2" la comencé a desarrollar y por un problema en mi equipo (debido que no esta preparada para soportar Android Studio) la maquina dejo de funcionar, no pude terminar de subir la actividad al repositorio, la cual fue subida por el compañero Julian, ya que nuestras activitys eran similar.  Complete las tareas de las Us que me fueron asignadas.
 * Link:
 
 
