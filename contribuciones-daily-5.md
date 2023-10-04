@@ -49,7 +49,7 @@
 ***
 
 * Pozzo, Carlos D.
-* Contribución:
+* Contribución: Completé el desarrollo de la activity "activity_contacto" con navegabilidad incluída. La misma fue realizada y probada con la "activity_main" en mi equipo, funcionando correctamente. Actualicé los cambios en mi rama en el repositorio remoto y posteriormente realicé el merge hacia la rama develop. Durante el día sábado estuve con problemas para actualizar mi repositorio local por conflictos en el merge. hacia el final de la jornada pude resolverlos y dejar actualizado mi repositorio local.
 * Link:
 
 
