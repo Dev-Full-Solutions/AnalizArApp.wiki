@@ -58,8 +58,7 @@
 ***
 
 * Rodríguez, Laura C.
-* Contribución:
-* Link:
+* Contribución: No pude finalizar mi activity por problemas técnicos de mi equipo. Que no han sido solucionados hasta el momento. Cerre las tareas que me fueron asignadas, complete las Dailys correspondientes.
 
 
 
