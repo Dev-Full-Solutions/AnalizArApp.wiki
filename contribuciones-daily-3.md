@@ -51,8 +51,9 @@
 ***
 
 * Pozzo, Carlos D.
-* Contribución:
-* Link:
+* Contribución: Creé las ramas feature y develop para completar la estructura de ramas sugeridas por las especificaciones del Sprint 1 según el documento de "Pautas.." publicado por la cátedra del módulo "Programador de aplicaciones móviles".
+Continué tomando notas de los videos del canal de YouTube MaxCodeDev donde explica el tema de la navegabilidad entre activities para compartir con el equipo. 
+* Link: https://youtu.be/03t5dh0-XdE?si=TCTEopigoul5zKko
 
 
 
