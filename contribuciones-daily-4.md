@@ -52,7 +52,8 @@
 
 * Pozzo, Carlos D.
 * Contribución: Cloné el repositorio remoto de nuestro proyecto en mi equipo utilizando la terminal o consola de Git. Creé mi rama personal de desarrollador "DevDanielPozzo". Añadí los íconos alojados en nuestro Drive, preparados por Katerinne, en la carpeta "assets" del proyecto. Generé las activities vacías "main" y "contacto" y actualicé el repositorio remoto co la base del proyecto para que el resto del equipo pueda realizar sus clonaciones y comenzar con el desarrollo de las activities asignadas.
-Preparé un documento en el Drive con un breve instructivo sobre el procedimiento a realizar. Compartí las novedades en el grupo de WhatsApp creado para las comunicaciones diarias. 
+Preparé un documento en el Drive con un breve instructivo sobre el procedimiento a realizar. Compartí las novedades en el grupo de WhatsApp creado para las comunicaciones diarias.
+Finalmente inicié con el desarrollo de la activity a mi cargo "activity_contacto".
 * Link: https://docs.google.com/document/d/1EpoVCz9Nv_mSOnS9WDI7p-9-uuMAtALu4q2Q_O186Ww/edit?usp=drive_link
 
 
