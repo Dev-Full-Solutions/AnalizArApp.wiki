@@ -31,7 +31,7 @@
 ***
 
 * Peralta, Katerinne F.
-* Contribución:
+* Contribución: Finalización de la Activity que me correspondía realizar, complete documentación en GitHub. 
 * Link:
 
 
