@@ -40,7 +40,12 @@
 ***
 
 * Ponce de Leon, Diego A.
-* Contribución:
+* Contribución: 
+  * Finalización de Activity Login
+  * Finalización de Activity Olvide contraseña
+  * Ayuda a compañeros con sus respectivas activities
+  * Realización de menú inferior para aplicación (una vez realizado el login)
+  * Complete la navegabilidad que faltaba de la aplicación
 * Link:
 
 
