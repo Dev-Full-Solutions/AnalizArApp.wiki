@@ -43,6 +43,9 @@
 
 * Ponce de Leon, Diego A.
 * Contribución:
+  * Clonación de repositorio remoto en mi equipo personal
+  * Creación de rama personal "DevDiegoPdl"
+  * Comienzo a trabajar en las US que me fueron asignadas
 * Link:
 
 
