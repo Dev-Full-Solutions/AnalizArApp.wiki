@@ -88,7 +88,9 @@ Finalmente inicié con el desarrollo de la activity a mi cargo "activity_contact
                 Creé un documento que describe la navegación de las diversas pantallas de la aplicación: 
                 https://docs.google.com/document/d/15-1uJQL5j6cbvNOW6nXaIH4tHz7MFD-S/edit
                 Actualicé el documento de navegación incorporándole modificaciones e imágenes del boceto: 
-                https://docs.google.com/document/d/1rMMQ6DvHAVQgcI2Vin_C_8KM8AybqPD2/edit
+                https://docs.google.com/document/d/1rMMQ6DvHAVQgcI2Vin_C_8KM8AybqPD2/edit 
+                Cloné el repositorio. Creé mi rama DevNoemíZalazar. Trabajé en las pantallas de bienvenida y onboarding 1, pero debido a una falencia 
+                técnica de mi computadora, no logré subir la información, tarea con la cual me asistió un compañero.
 
 
 
