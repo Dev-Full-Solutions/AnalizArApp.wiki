@@ -15,3 +15,6 @@ Nuestra bitácora se actualiza constantemente para ofrecer información actualiz
 - [Contribuciones Daily 4](contribuciones-daily-4)
 - [Contribuciones Daily 5](contribuciones-daily-5)
 - [Contribuciones Daily 6](contribuciones-daily-6)
+- [Contribuciones Daily 7](contribuciones-daily-7)
+- [Contribuciones Daily 8](contribuciones-daily-8)
+- [Contribuciones Daily 9](contribuciones-daily-9)
