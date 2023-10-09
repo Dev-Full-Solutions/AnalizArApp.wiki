@@ -1,4 +1,4 @@
-10 de octubre
+Martes, 10 de octubre
 
 ***
 
