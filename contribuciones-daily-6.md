@@ -34,6 +34,13 @@
 
 * Pozzo, Carlos D.
 * Contribución: 
+  * Actualicé mi repositorio local con la última versión y probar si funciona correctamente. (Funciona).
+  * Continué con la documentación de los Sprint 0 y 1 en el documento IEEE830.
+  * Incorporé el segmento para el Sprint 2 en el documento IEEE830 con la información ya disponible para avanzar en el proceso de documentación.
+  * Modifiqué el texto explicativo de la funcionalidad del botón "SOPORTE" para uniformarlo con los de las demás activities del proyecto.
+  * Volví a agregar el texto de pié de activity "By DevFullSolutions", eliminado por equivocación, con un enlace a la página "Presentación" del sitio web desarrollado en WordPress.
+  * Actualicé el repositorio remoto en GitHub con las modificaciones (git push y pull request a develop).
+  * Solicité al grupo que alguien actualice su repositorio local y pruebe emular la app para corroborar que funcione correctamente. Katy me confirmó que todo sigue ok, así que procedí a realizar el "Merge" a la rama "Main" para completar la entrega de la actualización segú lo solicita la cátedra.
 * Link:
 
 ***
