@@ -55,7 +55,9 @@ Martes, 10 de octubre
 ***
 
 * Zalazar, María N.
-* Contribución: 
+* Contribución: Participé de la reunión para tratar los lineamientos a seguir en el repositorio de GitHub. Se realizó un repaso de las observaciones y 
+                las actividades que se debían modificar y/o completar. Se consensuaron las TKs y US a realizar, las cuales serán presentadas al resto 
+                del equipo en la próxima reunión.
 * Link:
 
 ***
