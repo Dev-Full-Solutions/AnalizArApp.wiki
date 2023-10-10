@@ -33,7 +33,11 @@ Martes, 10 de octubre
 ***
 
 * Pozzo, Carlos D.
-* Contribución: 
+* Contribución:
+  * Comparto material de Android Developers sobre autenticación de usuarios para que lo analicen los integrantes del equipo que deben presentar una propuesta para abordar el tratamiento del login de los usuarios de nuestra aplicación móvil https://developer.android.com/training/id-auth?hl=es-419.
+  * Añadí el Anexo I del documento IEEE830 con el enlace al video DEMO del Sprint 1 sugerido por nuestro PO (Product Owner).
+  * Partiipé del trabajo del grupo interno "GitHub" en la elaboración de historias y tareas de usuario que actualizan el Product Backlog del proyecto. Este aporte se presentará al resto del equipo en la 2da reunión de la Planning Sprint 2 en la jornada de mañana míercoles 11 de octubre.
+  * Incorporé las ceremonias "Contribuciones Daily 6, 7 y 8 de la Wiki del proyecto.
 * Link:
 
 ***
