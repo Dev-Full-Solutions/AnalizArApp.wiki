@@ -74,7 +74,7 @@ Finalmente inicié con el desarrollo de la activity a mi cargo "activity_contact
 ***
 
 * Velázquez, Noemí A.
-* Contribución:
+* Contribución: Generación de script en MySQL según el DER planteado, y a partir de ello generación del Modelo cional. Actualización de la Documentacion del repositorio.
 * Link:
 
 
