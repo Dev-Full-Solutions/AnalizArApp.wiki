@@ -21,7 +21,7 @@ Martes, 10 de octubre
 ***
 
 * Peralta, Katerinne F.
-* Contribución: 
+* Contribución: Creación de un drive compartido, donde plantee las historias de usuarios y sus tareas correspondientes. Definición de algunas #TK.Estimacion de las tareas. Avanzo en la realización del diagrama de Caso de Uso. Se definió y refino con el grupo GitHub todas las tareas a completar en este nuevo Sprint 2. Investigación de ciertas funcionalidades para la aplicación. Cerré tareas del Sprint 1 que aun estaban abiertas, pero que ya estaban terminadas.
 * Link:
 
 ***
