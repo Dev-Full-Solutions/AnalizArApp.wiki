@@ -49,7 +49,7 @@ Martes, 10 de octubre
 ***
 
 * Velázquez, Noemí A.
-* Contribución:
+* Contribución: Investigación, prueba y practica de creación de base de datos, alta y consulta de datos para mostrar en forma gráfica en la activity Mis Consumos con SQLite a partir del material de la clase y de la web.
 * Link:
 
 ***
