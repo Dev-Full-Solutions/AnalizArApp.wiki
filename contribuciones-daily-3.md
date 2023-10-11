@@ -42,7 +42,7 @@
 ***
 
 * Ponce de Leon, Diego A.
-* Contribución:
+* Contribución:  
 * Link:
 
 
@@ -61,7 +61,7 @@ Continué tomando notas de los videos del canal de YouTube MaxCodeDev donde expl
 ***
 
 * Rodríguez, Laura C.
-* Contribución: Creacion de los 3 diseños del onboarding. Realizacion de la activity que me corresponde en Android Studio.
+* Contribución: Creación de los 3 diseños del onboarding. Realizacion de la activity que me corresponde en Android Studio.
 * Link:
 
 
@@ -70,7 +70,7 @@ Continué tomando notas de los videos del canal de YouTube MaxCodeDev donde expl
 ***
 
 * Velázquez, Noemí A.
-* Contribución:
+* Contribución: Trabajo en el desarrollo de la activity Mis consumos. 
 * Link:
 
 
