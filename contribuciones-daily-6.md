@@ -21,7 +21,7 @@
 ***
 
 * Peralta, Katerinne F.
-* Contribución: 
+* Contribución: Investigación sobre como optimizar la organización y todos los datos que deben llevar la las tarjetas del tablero Kanban (del sprint backlog). Investigación sobre como agregar las funcionalidades a la aplicación.
 * Link:
 
 ***
