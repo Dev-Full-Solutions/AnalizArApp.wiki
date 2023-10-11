@@ -71,7 +71,7 @@
 ***
 
 * Velázquez, Noemí A.
-* Contribución:
+* Contribución: Finalizacion del desarrollo de la vista de la activity Mis Consumos, con la inserción de gráficos tipos barchart, con colores y tipografias establecidas, y mostrando colores tipo semáforo según el consumo.
 * Link:
 
 
