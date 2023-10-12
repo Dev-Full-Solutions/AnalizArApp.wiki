@@ -18,4 +18,3 @@ Nuestra bitácora se actualiza constantemente para ofrecer información actualiz
 - [Contribuciones Daily 7](contribuciones-daily-7)
 - [Contribuciones Daily 8](contribuciones-daily-8)
 - [Contribuciones Daily 9](contribuciones-daily-9)
-- [Contribuciones Daily 10](contribuciones-daily-10)
