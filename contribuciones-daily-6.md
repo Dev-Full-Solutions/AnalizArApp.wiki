@@ -46,7 +46,7 @@
 ***
 
 * Rodríguez, Laura C.
-* Contribución: 
+* Contribución: Investigación sobre las principales buenas practicas en testing, armado de archivo para compartir con el grupo y posteriormente cargar al drive del proyecto.
 * Link:
 
 ***
