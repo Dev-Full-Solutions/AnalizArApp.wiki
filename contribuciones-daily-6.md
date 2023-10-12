@@ -52,7 +52,7 @@
 ***
 
 * Velázquez, Noemí A.
-* Contribución:
+* Contribución: Investigar sobre la creacion de una base de datos en SQLite y la manipulacion de los datos.
 * Link:
 
 ***
