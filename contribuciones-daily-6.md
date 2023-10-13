@@ -28,6 +28,8 @@
 
 * Ponce de Leon, Diego A.
 * Contribución: 
+  * Continué trabajando en la navegabilidad mejorando la funcionalidad del botón de atrás del celular
+  * Investigué sobre la utilización de Auth0 en proyectos de android studio
 * Link:
 
 ***
