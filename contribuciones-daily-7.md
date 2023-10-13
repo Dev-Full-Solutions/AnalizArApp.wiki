@@ -43,7 +43,7 @@ Martes, 10 de octubre
 ***
 
 * Rodríguez, Laura C.
-* Contribución: 
+* Contribución: Continuo investigando y armando archivo referido a las buenas practicas en testing. Investigando para el armado en conjunto con Anibal del manual de funcionalidades de la Aplicación para posteriormente hacer los casos de prueba de testing.  
 * Link:
 
 ***
