@@ -6,8 +6,7 @@
 
 
 * Donamaría, Julián
-* Contribución:
-* Link:
+* Contribución: Trabajé en una nueva actividad, el último paso del "demo onboarding". Continuaré trabajando en ésto. La falta de un diseño en figma dificultó coordinar.
 
 
 
