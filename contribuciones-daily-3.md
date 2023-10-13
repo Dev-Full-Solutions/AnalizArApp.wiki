@@ -61,9 +61,7 @@ Continué tomando notas de los videos del canal de YouTube MaxCodeDev donde expl
 ***
 
 * Rodríguez, Laura C.
-* Contribución: -Creación de los 3 diseños del onboarding.
-- Redacción de títulos y textos que acompañan la descripción de las imágenes.
--Realización de la activity (Onboarding 2) que me corresponde en Android Studio.
+* Contribución: -Creación de los 3 diseños del onboarding. Redacción de títulos y textos que acompañan la descripción de las imágenes.Realización de la activity (Onboarding 2) que me corresponde en Android Studio.
 * Link:
 
 
