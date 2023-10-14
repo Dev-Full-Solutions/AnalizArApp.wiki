@@ -3,8 +3,9 @@ Viernes, 13 de octubre
 ***
 
 * Donamaría, Julián
-* Contribución:
-* Link:
+* Realizado: sin avances
+* A realizar: a definir
+* Inconvenientes: Aún no he leído la teoría correspondiente. El "sprint backlog" continúa vacío.
 
 ***
 
