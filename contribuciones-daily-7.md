@@ -3,7 +3,7 @@ Martes, 10 de octubre
 ***
 
 Donamaría, Julián
-* Realizado: proponer issues para el backlog, relacionadas con CRUDs. Investigar sobre SQLite.
+* Realizado: proponer issues para el backlog, relacionadas con CRUDs. Empezar a investigar sobre SQLite.
 * A realizar: a definir
 * Inconvenientes: no hay backlog. No llegué a leer la teoría.
 
