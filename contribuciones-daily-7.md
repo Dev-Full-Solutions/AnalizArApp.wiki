@@ -2,9 +2,10 @@ Martes, 10 de octubre
 
 ***
 
-* Donamaría, Julián
-* Contribución:
-* Link:
+Donamaría, Julián
+* Realizado: proponer issues para el backlog, relacionadas con CRUDs
+* A realizar: a definir
+* Inconvenientes: no hay backlog. No llegué a leer la teoría.
 
 ***
 
