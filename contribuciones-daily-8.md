@@ -14,6 +14,13 @@ Donamaría, Julián
 
 * Morales, Aníbal E.
 * Contribución:
+
+**Realizado**: sin avances
+
+**A realizar**: Se realizara un manual de funcionalidad de la totalidad de la interfaz grafica, para realizar testing y tambien tener configurada la arquitectura del prototipo de manera escrita.
+
+**Inconvenientes**:  No  puedo realizar emulaciones en mi celular, y menos en la notebook, por lo tanto se me esta complicando el desarrollo de la app. Estoy buscando manera de solucionarlo.
+
 * Link:
 
 ***
