@@ -3,9 +3,9 @@ Viernes, 13 de octubre
 ***
 
 Donamaría, Julián
-* Realizado: sin avances
-* A realizar: a definir
-* Inconvenientes: Aún no he leído la teoría correspondiente. El "sprint backlog" continúa vacío.
+**Realizado**: sin avances
+**A realizar**: a definir
+**Inconvenientes**: Aún no he leído la teoría correspondiente. El "sprint backlog" continúa vacío.
 
 ***
 
