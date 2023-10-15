@@ -32,7 +32,7 @@ Donamaría, Julián
 ***
 
 * Peralta, Katerinne F.
-* Contribución: 
+* Contribución: Finalización de la modificación del diagrama de caso de uso. Participe de la creación de las historias de usuarios y de las tareas para el sprint backlog, también de la estimación de las mismas. También de la corrección acerca de las historias de usuarios y de las tareas del sprint 0. Investigación sobre como llevar a cabo la funcionalidad de la aplicación.
 * Link:
 
 ***
