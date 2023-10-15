@@ -69,7 +69,7 @@ Continué tomando notas de los videos del canal de YouTube MaxCodeDev donde expl
 ***
 
 * Velázquez, Noemí A.
-* Contribución: Trabajo en el desarrollo de la activity Mis consumos. 
+* Contribución: Desarrollo de la activity Mis consumos. 
 * Link:
 
 
