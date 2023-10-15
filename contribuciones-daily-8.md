@@ -59,7 +59,7 @@ Donamaría, Julián
 ***
 
 * Velázquez, Noemí A.
-* Contribución: Investigacion sobre la presentacion de los graficos barchart de consumos, segun el modelo planteado
+* Contribución: Investigacion para el desarrollo de la presentacion de los graficos barchart de consumos, segun el modelo planteado
 * Link:
 
 ***
