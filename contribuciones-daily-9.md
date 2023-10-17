@@ -4,7 +4,9 @@ Martes, 17 de octubre
 
 Donamaria, Julián
 **Actividad realizada**: lectura
+
 **Para hacer**: arreglar problemas en "onboarding"
+
 **Impedimientos**: -
 
 ***
