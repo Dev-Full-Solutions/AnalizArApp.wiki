@@ -67,6 +67,8 @@ Agregué al Product Backlog las tareas correspondientes al Sprint2, les asigné 
 Informé sobre esto al resto del equipo mediante la mensajería instantánea utilizada para las comunicaciones internas.
 
 En cuanto al código, el 13/10 tuve que volver a clonar el repositorio, ya que no pude terminar de resolver los conclictos técnicos con mi computadora, así como con el IDE que me genera fallas. Pero, dentro de mis limitaciones, le doy continuidad a las pantallas que inicié en el sprint anterior.
+Además, generé la estructura de la daily 9 para que pueda ser completada con las contribuciones de cada integrante.
+
 
 * Link:
 
