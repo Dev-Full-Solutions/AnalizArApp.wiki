@@ -57,6 +57,17 @@ Martes, 17 de octubre
 
 * Zalazar, María N.
 * Contribución: 
+Completando tareas que fueron observadas en la corrección:
+
+Redacté las issues correspondientes al Sprint 0 y algunas pendientes del sprint 1, agregándoles sus correspondientes labels.
+
+Tomé las issues del Sprint 0 y 1 que Katerinne Peralta sumó al product backlog. Las pasé al tablero kanban en sus diferentes instancias (Sprint backlog, In Progress, Done), las cuales habíamos realizado en tiempo y forma, pero no se habían documentado. Finalmente cerré cada issue y también el Milestone para dar por finalizados los Sprints 0 y 1. 
+
+Agregué al Product Backlog las tareas correspondientes al Sprint2, les asigné su correspondiente label, project y milestone. Además, agregué el contributor en los casos confirmados. En las demás, cada integrante que se la autoasigne, deberá agregarse como contributor, así como las subtareas necesarias para poder llegar al done. Sin olvidar que aquel que se la autoasigne, deberá pasar la TK por todas las instancias del tablero Kanban y cerrarla al momento de darla por finalizada.
+Informé sobre esto al resto del equipo mediante la mensajería instantánea utilizada para las comunicaciones internas.
+
+En cuanto al código, el 13/10 tuve que volver a clonar el repositorio, ya que no pude terminar de resolver los conclictos técnicos con mi computadora, así como con el IDE que me genera fallas. Pero, dentro de mis limitaciones, le doy continuidad a las pantallas que inicié en el sprint anterior.
+
 * Link:
 
 ***
