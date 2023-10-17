@@ -32,6 +32,15 @@ Donamaria, Julián
 
 * Ponce de Leon, Diego A.
 * Contribución: 
+  * Me auto asigné en las tareas y US que me correspondían
+  * Incorporé las tareas necesarias en dichas US
+  * Trabajé en el Tablero Kanban con respecto a mis US y TK
+  * Arreglé el bug del botón atrás del celular que afectaba la navegabilidad
+  * Implementé el sistema de login mediante Firebase
+  * Implementé el sistema de logout
+  * Implementé la funcionalidad de "Olvidé contraseña"
+  * Implementé funcionalidad especial al botón de atrás en las activities Home y Main para que consulte si quiere cerrar la aplicación
+  * Realicé testeos de las nuevas funcionalidades
 * Link:
 
 ***
