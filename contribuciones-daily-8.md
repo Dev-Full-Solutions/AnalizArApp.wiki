@@ -53,7 +53,7 @@ Donamaría, Julián
 ***
 
 * Rodríguez, Laura C.
-* Contribución: Investigacion de las normas APA, para adecuar el documento IEEE830 segun corresponda.
+* Contribución: Investigacion de las normas APA, para adecuar el documento IEEE830 segun corresponda. Preparacion del Manual de funcionalidades de la Aplicación para la realizacion del testing. 
 * Link:
 
 ***
