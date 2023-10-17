@@ -1,4 +1,4 @@
-Viernes, 20 de octubre
+Jueves, 19 de octubre
 
 ***
 
