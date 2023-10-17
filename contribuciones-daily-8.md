@@ -39,6 +39,9 @@ Donamaría, Julián
 
 * Ponce de Leon, Diego A.
 * Contribución: 
+  * Instalé en mi nuevo equipo todo lo relacionado a este proyecto para continuar con su desarrollo
+  * Investigué alternativas de autenticación como Firebase debido a la poca información que hay sobre Auth0 en android
+  * Empecé a desarrollar la solución a un bug del botón atrás del celular que afectaba a la navegabilidad
 * Link:
 
 ***
