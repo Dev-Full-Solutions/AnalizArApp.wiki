@@ -2,9 +2,10 @@ Martes, 17 de octubre
 
 ***
 
-* Donamaría, Julián
-* Contribución:
-* Link:
+Donamaria, Julián
+**Actividad realizada**: lectura
+**Para hacer**: arreglar problemas en "onboarding"
+**Impedimientos**: -
 
 ***
 
