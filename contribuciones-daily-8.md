@@ -53,7 +53,7 @@ Donamaría, Julián
 ***
 
 * Rodríguez, Laura C.
-* Contribución: 
+* Contribución: Investigacion de las normas APA, para adecuar el documento IEEE830 segun corresponda.
 * Link:
 
 ***
