@@ -9,16 +9,16 @@ Nuestra bitácora se actualiza constantemente para ofrecer información actualiz
 
 
 
-- [Contribuciones Daily 01](contribuciones-daily-01)
-- [Contribuciones Daily 02](contribuciones-daily-02)
-- [Contribuciones Daily 03](contribuciones-daily-03)
-- [Contribuciones Daily 04](contribuciones-daily-04)
-- [Contribuciones Daily 05](contribuciones-daily-05)
-- [Contribuciones Daily 06](contribuciones-daily-06)
-- [Contribuciones Daily 07](contribuciones-daily-07)
-- [Contribuciones Daily 08](contribuciones-daily-08)
-- [Contribuciones Daily 09](contribuciones-daily-09)
-- [Contribuciones Daily 10](contribuciones-daily-10)
+- [Contribuciones Daily 01](contribuciones-daily-01)  
+- [Contribuciones Daily 02](contribuciones-daily-02)  
+- [Contribuciones Daily 03](contribuciones-daily-03)  
+- [Contribuciones Daily 04](contribuciones-daily-04)  
+- [Contribuciones Daily 05](contribuciones-daily-05)  
+- [Contribuciones Daily 06](contribuciones-daily-06)  
+- [Contribuciones Daily 07](contribuciones-daily-07)  
+- [Contribuciones Daily 08](contribuciones-daily-08)  
+- [Contribuciones Daily 09](contribuciones-daily-09)  
+- [Contribuciones Daily 10](contribuciones-daily-10)  
 
 
 
