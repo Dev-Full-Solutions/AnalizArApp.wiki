@@ -39,7 +39,7 @@ Martes, 17 de octubre
   * Generé las historias anteriormente citadas en GitHub respetando los criterios del documento "Pautas..." de la plataforma del ISPC, etiqueté a miembros del equipo para que tomen conocimiento del avance y se asignen sus tareas. Finalmente añadí las historias de usuario al project y al Backlog del Sprint 2.
 * Link: 
   * [Ver Project](https://github.com/orgs/Dev-Full-Solutions/projects/1/views/1) 
-  * [Ver Documento de Drive "Tareas Para el Tablero Kanban" con el refinamiento de #US y #TK para el Sprint 2](https://github.com/orgs/Dev-Full-Solutions/projects/1/views/1)
+  * [Ver Documento de Drive "Tareas Para el Tablero Kanban" con el refinamiento de #US y #TK para el Sprint 2](https://docs.google.com/document/d/1suqpEcsz795B49qFvVHS9QASCsO6e9lLiXjTv8ZA5X4/edit?usp=drive_link)
 
 ***
 
