@@ -29,6 +29,7 @@ Donamaría, Julián
 
 * Ponce de Leon, Diego A.
 * Contribución: 
+  * Debido a problemas técnicos con mi notebook no pude hacer aportes, esperando mi nuevo equipo.
 * Link:
 
 ***
