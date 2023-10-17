@@ -21,7 +21,7 @@ Martes, 17 de octubre
 ***
 
 * Peralta, Katerinne F.
-* Contribución: 
+* Contribución: Redacte las Issues del Sprint 2. Cargue las Issues del Sprint 0 en el tablero Kanban con sus correspondientes Labels, María N. Zalazar cerro dichas Issues. Subí al GitHub la modificación del Diagrama de Caso de Uso, correspondiente a la corrección del Sprint 1. Comencé a trabajar sobre la funcionalidad de la Activity que me auto-asigné.
 * Link:
 
 ***
