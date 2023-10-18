@@ -83,11 +83,23 @@ Tomé las issues del Sprint 0 y 1 que Katerinne Peralta sumó al product backlog
 
 Agregué al Product Backlog las tareas correspondientes al Sprint2, les asigné su correspondiente label, project y milestone. Además, agregué el contributor en los casos confirmados. En las demás, cada integrante que se la autoasigne, deberá agregarse como contributor, así como las subtareas necesarias para poder llegar al done. Sin olvidar que aquel que se la autoasigne, deberá pasar la TK por todas las instancias del tablero Kanban y cerrarla al momento de darla por finalizada.
 Informé sobre esto al resto del equipo mediante la mensajería instantánea utilizada para las comunicaciones internas.
+Por otra parte, generé la estructura de la daily 9 para que pueda ser completada con las contribuciones de cada integrante.
 
 En cuanto al código, el 13/10 tuve que volver a clonar el repositorio, ya que no pude terminar de resolver los conclictos técnicos con mi computadora, así como con el IDE que me genera fallas. Pero, dentro de mis limitaciones, le doy continuidad a las pantallas que inicié en el sprint anterior.
-Además, generé la estructura de la daily 9 para que pueda ser completada con las contribuciones de cada integrante.
+Me encuentro trabajando en las activities: Main y Onboarding1.
+
+Redacté mis tareas y criterios de aceptación, correspondientes a cada US.
+Agregué las tareas correspondientes a ambas US, las cuales voy marcando a medida que las voy completando. Para, posteriormente, agregar y cumplimentar los mencionados criterios.
+
+[#US47 Como usuario quiero ver la funcionalidad completa de la activity "Main" para poder ingresar a la aplicación.#105](https://github.com/Dev-Full-Solutions/AnalizArApp/issues/105)
+
+[#US48 Como usuario quiero ver la funcionalidad completa de la activity "Onboarding 1" para poder realizar el tour de la aplicación.#106](https://github.com/Dev-Full-Solutions/AnalizArApp/issues/106)
+
+Estoy realizando actividades de mejoras, como cambios en botones (eliminar, modificar y agregar, según el caso) que se vinculan con la navegabilidad. Pero, principalmente, readecuando el código para optimizar la accesibilidad para los usuarios con discapacidades visuales y/o auditivas.
+Estoy generando un código más accesible en relación a texto, imágenes y botones.
+
+Además, me encuentro recabando información sobre la implementación de casos de pruebas, ya que mi próxima actividad, la cual ya me autoasigné es [#TK Implementación de Caso de Prueba para la función de login de Usuarios](https://github.com/Dev-Full-Solutions/AnalizArApp/issues/89)
 
 
-* Link:
 
 ***
