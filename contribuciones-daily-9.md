@@ -14,6 +14,15 @@ Donamaria, Julián
 
 * Morales, Aníbal E.
 * Contribución:
+- Me encuentro desarrollando la #US43. Solucionando los problemas de margenes y ubicacion de los containers. 
+- A la vez me encuentro aprendiendo el funcionamientro de SQLite, leyendo los apuntes de ISPC y algunos videos y tutoriales por Youtube y demas.
+- En el equipo de Testin nos encontramos realizando en conjunto con la compañera Laura Rodriguez un manual de funcionalidad de la App comentado en la 
+  Daily Anterior.
+
+*Impedimentos: Por el momento no estoy teniendo grandes problemas, pero si me esta costando recuperar los datos de la BD para poder representarlo en la 
+ activity. Todavia estoy intentando mediante tutoriales y tambien mediante prueba y error poder solucionar este problema, pero si no lo soluciono para el 
+ dia Jueves 19, lo mas probable es que necesite ayuda. Ya que la principal funcion de la Activity "Mi Cuenta" es mostrar los datos al usuario que se 
+ encuentran alojados en la BD.
 * Link:
 
 ***
