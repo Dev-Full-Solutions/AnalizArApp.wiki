@@ -62,8 +62,8 @@ Donamaria, Julián
 ***
 
 * Rodríguez, Laura C.
-* Contribución: Me encuentro trabajando en la #US40 "Como usuario quiero ver la funcionalidad completa de la activity "MI Consumo" para consultar el consumo energético que he realizado" en conjunto con noemi velazquez ya que es una activity que requiere mucho trabajo para 1 sola persona.
-Continuo recaudando informacion sobre las normas APA
+* Contribución: Me encuentro trabajando en la #US40 "Como usuario quiero ver la funcionalidad completa de la activity "MI Consumo" para consultar el consumo energético que he realizado" en conjunto con Noemi Velazquez ya que es una activity que requiere mucho trabajo para 1 sola persona.
+Continuo recaudando información sobre las normas APA y  la Preparación del Manual de funcionalidades de la Aplicación para la realización del testing.
 * Link:
 
 ***
