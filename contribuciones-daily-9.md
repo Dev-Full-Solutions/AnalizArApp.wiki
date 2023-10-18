@@ -50,9 +50,14 @@ Donamaria, Julián
   * Durante el fin de semana (sábado 14 y domingo 15) colaboré en el refinamiento de las historias de usuario correspondientes al Sprint 2 (#US40 a #US50) para que cada integrante del equipo pueda asignarse la que le corresponda en función del desarrollo realizado en el Sprint 1 a partir de la mañana del lunes 16 de octubre de 2023.
   * También colaboré en las correcciones observadas por nuestra PO (la profesora Viviana Guillen) respecto de las tareas realliadas en el Sprint 0 y que omitimos su gestión en GitHub.
   * Generé las historias anteriormente citadas en GitHub respetando los criterios del documento "Pautas..." de la plataforma del ISPC, etiqueté a miembros del equipo para que tomen conocimiento del avance y se asignen sus tareas. Finalmente añadí las historias de usuario al project y al Backlog del Sprint 2.
+  * Hoy, martes 17 de octubre inicié el desarrollo de la #US46 a mi cargo, abordando la optimización del título de la activity "Contacto" y agregando funcionalidades de accesibilidad para personas disminuídas visualmente o ciegas. Apliqué accesibilidad sobre el título, imágen, botón y enlace de dicha activity.
+  * Para comprobar la funcionalidad en materia de accesibilidad activé la herramienta "TalkBack" desarrollada por Google para dispositivos Android en mi dispositivo móvil y accedí a la aplicación. Para llegar a probar mi activity tuve que navegar la aplicación comprobando el correcto funcionamiento de la navegabilidad optimizada por otros miembros del equipo, hasta poder comprobar el correcto funcionamiento de mi contribución.
+  * A la fecha he logrado un avance del 40% de la #US46.
+  * Por otra parte estuve en el encuentro sincrónico de hoy para tomar nota de los temas abordados y compartirlos con el resto del equipo. Además le consulté a la profesora Anahí sobre los requerimientos y documentación de estudio sobre el tema accesibilidad y a la profesora Viviana sobre el tema académico de uno de los integrantes del equipo y poder programar las actividades que necesité para poder regularizar/promocionar el módulo.
 * Link: 
   * [Ver Project](https://github.com/orgs/Dev-Full-Solutions/projects/1/views/1) 
   * [Ver Documento de Drive "Tareas Para el Tablero Kanban" con el refinamiento de #US y #TK para el Sprint 2](https://docs.google.com/document/d/1suqpEcsz795B49qFvVHS9QASCsO6e9lLiXjTv8ZA5X4/edit?usp=drive_link)
+  * [Material sobre Accesibilidad Web y móvil](https://accesibilidadenlaweb.com.ar/)
 
 ***
 
