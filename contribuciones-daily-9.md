@@ -28,7 +28,7 @@ Donamaria, Julián
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Con Noe V estuvimos avanzando con el CRUD a la BD de consumos y alarmas. Generamos rama featureConsumosAlarmas para trabajar con el codigo. Vamos a trabajar creando los services para interactuar con la BD y crear las clases que sean necesarias para visualizar los datos en la app.
 * Link:
 
 ***
