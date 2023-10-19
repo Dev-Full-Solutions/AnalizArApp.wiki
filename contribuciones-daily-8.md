@@ -26,7 +26,7 @@ Donamaría, Julián
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Sigo investigando base de datos. Modifique y subi el DER segun las observaciones de la correccion.
 * Link:
 
 ***
