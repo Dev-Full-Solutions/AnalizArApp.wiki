@@ -16,7 +16,7 @@ Donamaría, Julián
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Investigue con respecto a autenticacion de usuarios e implementacion de base de datos. Para la autenticacion de usuarios sugeri implementar Firebase, y para el CRUD usar una BD local SQLite en vez de usar un servidor exclusivo debido a los problemas que causaria buscar hosting.
 * Link:
 
 ***
