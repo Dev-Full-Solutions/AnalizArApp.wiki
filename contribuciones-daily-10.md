@@ -21,7 +21,7 @@ Jueves, 19 de octubre
 ***
 
 * Peralta, Katerinne F.
-* Contribución: 
+* Contribución: Continuo con la realización de la funcionalidad de mi Activity "Mis Alarmas 1".Le di funcionalidad a los botones Switch de Activación/Desactivación. Incorpore los nuevos lineamientos del manual de accesibilidad, tipografía y colores institucionales del proyecto. Estoy complicada en cuanto a la funcionalidad del botón "+" para agregar la alarma seleccionada por el botón Switch. Continuo con la investigación para poder dar la funcionalidad completa a mi Activity.
 * Link:
 
 ***
