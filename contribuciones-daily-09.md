@@ -78,7 +78,7 @@ Continuo recaudando información sobre las normas APA y  la Preparación del Man
 ***
 
 * Velázquez, Noemí A.
-* Contribución:
+* Contribución:Trabajo en conjunto con Christopher Morales acordando criterios para el diseño de la BD  y la manipulación de la misma para el CRUD de Alarmas y Consumos. Generación de la rama FeatureMisConsumosMisAlarmas para trabajar en conjunto en el desarrollo de las activitys Mis Consumos y Mis Alarmas. 
 * Link:
 
 ***
