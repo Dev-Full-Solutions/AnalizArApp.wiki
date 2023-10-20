@@ -3,8 +3,12 @@ Jueves, 19 de octubre
 ***
 
 * Donamaría, Julián
-* Contribución:
-* Link:
+
+**Actividad realizada:** sin actividad
+
+**Por realizar:** corregir actividades de "onboarding 2 y 3"
+
+**Impedimentos:** no pude dedicar tiempo en la semana. Pero el fin de semana retomo actividad.
 
 ***
 
