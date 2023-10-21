@@ -48,8 +48,8 @@ Jueves, 19 de octubre
 ***
 
 * Rodríguez, Laura C.
-* Contribución: 
-* Link:
+* Contribución: Trabajando actualmente en la propuesta para mejorar el documento IEEE830, aplicando las normas APA vigentes, una vez presentadas al grupo, comenzare con los cambios pertinentes. Sigo recaudando informacion sobre buenas practicas en testing y el armado del archivo para realizar las misma. Seguimos con Noe V. trabajando en la US asignada, buscando informacion para lograr mostrar los datos de los consumos. 
+* Link: https://drive.google.com/drive/folders/1qDxGJOKFCKnK49Cq2XGRKjKftwRQnV2z
 
 ***
 
