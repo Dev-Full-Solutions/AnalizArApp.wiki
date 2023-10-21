@@ -61,6 +61,62 @@ Jueves, 19 de octubre
 
 * Zalazar, María N.
 * Contribución: 
-* Link:
+
+* Participé activamente, junto al compañero de equipo Daniel Pozzo de la readecuación del Manual de estilo de AnalizArApp con un enfoque de 
+
+accesibilidad.
+ 
+Se evaluaron los requerimientos solicitados, se consensuaron los pasos a seguir, se decidió redactar un documento que refleje todos los cambios 
+
+que como desarrolladores debemos realizar en este Sprint (readecuación de colores, contrastes, tipografía, inclusión de textos alternativos, formularios accesibles, entre otras cuestiones).
+
+La labor realizada se refleja en la siguiente TK: 
+
+#TK Optimizar el manual de estilos de diseño de la applicación para obtener un diseño accesible#115 (la cual me auto-asigné y en la que incluí las subtareas necesarias para implementar la actividad)
+
+Asimismo, queda registro del trabajo conjunto mencionado en el siguiente Drive: https://docs.google.com/document/d/1UvBtSrs3YzPGPnMd6QUBynwFhnOBBpSu/edit
+
+En tanto, se creó una TK vinculada al tema, para focalizar en un solo espacio la implementación de la optimización en el marco de la acceesibilidad de cada una de las activities:
+
+#TK Optimizar formatos y estilos de diseño de las activities de la app para obtener un diseño accesible.#85(espacio en el cual también me auto-asigné)
+
+
+
+* Me encuentro trabajando en mis activities:
+ 
+#US48 Como usuario quiero ver la funcionalidad completa de la activity 
+
+"Onboarding 1" para poder realizar el tour de la aplicación y que esta 
+
+experiencia me resulte accesible.#106
+
+#US47 Como usuario quiero ver la funcionalidad completa de la activity "Main" 
+
+para poder ingresar a la aplicación mediante logueo o tener la posibilidad de 
+
+iniciar el tour y que todas esas opciones me sean accesibles.#105
+
+Las mismas quedaron en stand by, hasta tanto se terminara de definir el nuevo Manual de estilo, para evitar el retrabajo. Una vez completada esa instancia, procedí a implementar las readecuaciones relacionadas con la accesibilidad.
+ 
+Actualmente, sigo trabajando en ello, procurando emular las pantallas en diversos dispositivos para asegurar su correcto funcionamiento. Estoy realizando las pruebas de emulación con un dispositivo Moto C con Android 7, un Motorola motor(7) Android 10 y un TLC 6165A con Android 12.
+
+
+
+* Por otro lado, atendiendo a la TK que tengo pendiente sobre el Caso de Prueba de la activity Login, realicé consultas en comunidades y a contactos que trabajan en el área de testing sobre herramientas para la implementación de los casos de prueba con productos Android, principalmente, enfocado en el testeo de la funcionalidad login.
+
+
+Además, aquí aporto material sobre algunos de los temas que estuve investigando.
+
+https://www.youtube.com/watch?v=IQGya-DTBbo 
+
+https://cl.abstracta.us/blog/pruebas-software-aplicacion-movil/
+
+https://developer.android.com/studio/test?hl=es-419
+
+https://trbl-services.eu/blog-ejemplo-practico-con-appium-app-android-nativa/
+
+https://www.youtube.com/watch?v=miRs8XlZRcI
+
+
 
 ***
