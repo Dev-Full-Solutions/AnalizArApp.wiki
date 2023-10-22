@@ -54,7 +54,7 @@ Jueves, 19 de octubre
 ***
 
 * Velázquez, Noemí A.
-* Contribución:
+* Contribución: Desarrollo de la funcionalidad de la activity Mis Consumos, carga de datos para prueba del codigo para la recuperacion de los datos. Trabajo en conjunto con Christopher Morales en rama FeatureMisConsumosMisAlarmas.
 * Link:
 
 ***
