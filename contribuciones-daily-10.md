@@ -13,7 +13,7 @@ Jueves, 19 de octubre
 ***
 
 * Morales, Aníbal E.
-* Contribución:
+* Contribución: Sin avances, me encontre tratando de solucionar problemas de margenes sin que se desordenara la pagina.
 * Link:
 
 ***
