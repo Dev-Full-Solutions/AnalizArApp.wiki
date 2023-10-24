@@ -67,3 +67,10 @@ https://ideaboardz.com/for/Retrospective%20Sprint%200/5053971
 
 https://ideaboardz.com/for/Retrospectiva%20sprint%201/5079628
 ***
+
+## Retrospectiva Sprint 2
+
+**Fecha**:  29/10/2023
+
+https://ideaboardz.com/for/Retrospective%20Sprint%202/5085168
+***
