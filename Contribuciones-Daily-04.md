@@ -1,4 +1,4 @@
-**28 de septiembre**
+Jueves, 28 de septiembre
 
 ***
 
