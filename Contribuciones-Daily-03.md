@@ -1,4 +1,4 @@
-**26 de septiembre**
+Martes, 26 de Septiembre
 
 ***
 
