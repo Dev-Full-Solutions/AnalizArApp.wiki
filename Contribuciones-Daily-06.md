@@ -1,4 +1,4 @@
-06 de octubre
+Viernes, 06 de octubre
 
 ***
 
