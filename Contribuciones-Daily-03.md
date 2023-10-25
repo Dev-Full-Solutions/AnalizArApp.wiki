@@ -2,14 +2,8 @@
 
 ***
 
-
-
-
 * Donamaría, Julián
 * Contribución: Trabajé en una nueva actividad, el último paso del "demo onboarding". Continuaré trabajando en ésto. La falta de un diseño en figma dificultó coordinar.
-
-
-
 
 ***
 
@@ -17,17 +11,11 @@
 * Contribución:
 * Link:
 
-
-
-
 ***
 
 * Morales, Christopher
 * Contribución:
 * Link:
-
-
-
 
 ***
 
@@ -35,17 +23,11 @@
 * Contribución: Realización de la Activity que me corresponde hacer en Android Studio. Modificación en algunos de los iconos de la aplicación. 
 * Link:
 
-
-
-
 ***
 
 * Ponce de Leon, Diego A.
 * Contribución:  
 * Link:
-
-
-
 
 ***
 
@@ -54,26 +36,17 @@
 Continué tomando notas de los videos del canal de YouTube MaxCodeDev donde explica el tema de la navegabilidad entre activities para compartir con el equipo. 
 * Link: https://youtu.be/03t5dh0-XdE?si=TCTEopigoul5zKko
 
-
-
-
 ***
 
 * Rodríguez, Laura C.
 * Contribución: -Creación de los 3 diseños del onboarding. Redacción de títulos y textos que acompañan la descripción de las imágenes.Realización de la activity (Onboarding 2) que me corresponde en Android Studio.
 * Link:
 
-
-
-
 ***
 
 * Velázquez, Noemí A.
 * Contribución: Investigacion para el desarrollo de la activity Mis consumos en forma grafica
 * Link:
-
-
-
 
 ***
 
@@ -85,9 +58,5 @@ Continué tomando notas de los videos del canal de YouTube MaxCodeDev donde expl
                 https://docs.google.com/document/d/1qnc8S_CZR9S_Bf6046ahBDUF5hi2Vi0i/edit?rtpof=true
                 Propuse profundizar las estimaciones: 
                 https://docs.google.com/document/d/135sqSfnlIIaBfbK7r2YQQ5hGB6Tv7cEV/edit?rtpof=true
-
-
-
-
 
 ***
