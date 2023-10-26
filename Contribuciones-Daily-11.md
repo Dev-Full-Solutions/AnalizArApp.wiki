@@ -34,7 +34,15 @@ Martes, 24 de Octubre
 
 * Pozzo, Carlos D.
 * Contribución: 
+  * Emulé en m celular la aplicación con mi desarrollo finalizado anoche de la activity "Contacto" y la funcionalidad del botón "SOPORTE". Realicé algunas pruebas. El formulario se envía por email correctamente. El email se recibe correctamente (utilicé mi email personal para realizar la prueba.
+  * Actualicé la rama develop de GitHub para que el resto del equipo pueda actualizar sus repositorios locales y realizar pruebas para detectar Bugs y/o sugerir mejoras al código.
+  * #TK Optimizar formatos y estilos de diseño de las activities de la app para obtener un diseño accesible. #85 (Edite la descripción de la tarea grupal cargando las activities generadas hasta el momento y asignándo la tarea a todo el equipo. El formato checklist permite a lo integrantes del equipo informar sus avances de manera simple).
+  * #TK Crear demo final en video con participación de todo el equipo describiendo todas las funcionalidades para mostrar el producto terminado. #95 (Agregué un checklist al cuerpo de la tarea para que cada integrante del equipo pueda informar su producción individual y así poder compaginar el material y realizar la entrega del requerimiento).
+  * Modifiqué el diseño de activity_video.xml para mejorar la UX y uniformar el estilo con el de las demás activities del proyecto.
+
 * Link: 
+  * https://www.google.com/url?q=https://github.com/Dev-Full-Solutions/AnalizArApp/issues/85&sa=D&source=calendar&usd=2&usg=AOvVaw3A2mglxi-hOKidqOqkhddi
+  * https://www.google.com/url?q=https://github.com/Dev-Full-Solutions/AnalizArApp/issues/95&sa=D&source=calendar&usd=2&usg=AOvVaw1GmM-AWwutI700C6lHuKpA
   
 ***
 
