@@ -3,8 +3,11 @@ Viernes, 27 de Octubre
 ***
 
 * Donamaría, Julián
+
 Realizado: desarrollé una prueba automatizada con Selenium ([wiki](https://github.com/Dev-Full-Solutions/AnalizArApp/wiki/Testing))
+
 A realizar: video demo
+
 Impedimentos: -
 
 ***
