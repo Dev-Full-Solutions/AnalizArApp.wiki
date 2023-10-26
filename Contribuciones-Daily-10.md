@@ -1,4 +1,4 @@
-Jueves, 19 de octubre
+Jueves, 19 de Octubre
 
 ***
 
@@ -80,8 +80,6 @@ En tanto, se creó una TK vinculada al tema, para focalizar en un solo espacio l
 
 #TK Optimizar formatos y estilos de diseño de las activities de la app para obtener un diseño accesible.#85(espacio en el cual también me auto-asigné)
 
-
-
 * Me encuentro trabajando en mis activities:
  
 #US48 Como usuario quiero ver la funcionalidad completa de la activity 
@@ -100,10 +98,7 @@ Las mismas quedaron en stand by, hasta tanto se terminara de definir el nuevo Ma
  
 Actualmente, sigo trabajando en ello, procurando emular las pantallas en diversos dispositivos para asegurar su correcto funcionamiento. Estoy realizando las pruebas de emulación con un dispositivo Moto C con Android 7, un Motorola motor(7) Android 10 y un TLC 6165A con Android 12.
 
-
-
 * Por otro lado, atendiendo a la TK que tengo pendiente sobre el Caso de Prueba de la activity Login, realicé consultas en comunidades y a contactos que trabajan en el área de testing sobre herramientas para la implementación de los casos de prueba con productos Android, principalmente, enfocado en el testeo de la funcionalidad login.
-
 
 Además, aquí aporto material sobre algunos de los temas que estuve investigando.
 
@@ -116,7 +111,5 @@ https://developer.android.com/studio/test?hl=es-419
 https://trbl-services.eu/blog-ejemplo-practico-con-appium-app-android-nativa/
 
 https://www.youtube.com/watch?v=miRs8XlZRcI
-
-
 
 ***
