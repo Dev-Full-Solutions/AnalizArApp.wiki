@@ -1,4 +1,4 @@
-Viernes, 13 de octubre
+Viernes, 13 de Octubre
 
 ***
 
@@ -70,14 +70,9 @@ Donamaría, Julián
 * Zalazar, María N.
 * Contribución: 
 
-
 Incorporé al listado correspondiente a los Sprints 0, 1 y 2, algunas sugerencias de US y TKs, en relación a la puesta en común realizada con el equipo y que en la reunión de mañana terminaremos de consensuar para ingresarlas al Backlog del producto.
 
-
-
 Investigué los temas propuestos desde el área de testing y aporto este material sobre accesibilidad para que sea tenido en cuenta en el trabajo del Sprint 2 (quedó a disposición de los integrantes del grupo de desarrolladores como material de consulta en el Drive general de AnalizArApp).
-
-
 
 * Accesibilidad en productos digitales
 
@@ -85,13 +80,11 @@ https://docs.google.com/document/d/13mPBkILVnH132P_tYLx8W2UqOMsU6HBZ/edit?
 
 usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
 
-
 * Botones y enlaces predictivos en Android
 
 https://docs.google.com/document/d/154normf4ARevXLsCxWbk_ufasnZJcg0P/edit?
 
 usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
-
 
 * Combinación de colores para mejorar accesibilidad
 
@@ -99,20 +92,17 @@ https://docs.google.com/document/d/1oZZ3IxQugT9xlntjxeRR0glC-kjfhN09/edit?
 
 usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
 
-
 * Estructura ordenada por niveles y temáticas
 
 https://docs.google.com/document/d/1wCcpIxIupbyu2FesF-Nsd53FiNVPzFmX/edit?
 
 usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
 
-
 * Formulario accesible en Android
 
 https://docs.google.com/document/d/1ecn5loE-She4fXMmM7wT7YEqnqBUgG3V/edit?
 
 usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
-
 
 * Testeo con lectores de pantalla
 
@@ -126,16 +116,11 @@ https://docs.google.com/document/d/12j_Zt8BcOMOLap2Kj2mIyGZrl3N0P59i/edit?
 
 usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
 
-
 * Textos accesibles
 
 https://docs.google.com/document/d/1TUtWImQOZJGG_4U7vx5FNQysUDX-74Dz/edit?
 
 usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
-
-
-
-
 
 **Webs:**
 
@@ -143,13 +128,8 @@ usp=sharing&ouid=115519544386003290872&rtpof=true&sd=true
 Understanding WCAG 2 Contrast and Color Requirements
 https://webaim.org/articles/contrast/
 
-
 •	Web Content Accessibility Guidelines (WCAG) 2.1
 https://www.w3.org/TR/WCAG21/
-
-
-
-
 
 **Videos:**
 
@@ -164,6 +144,5 @@ https://www.youtube.com/watch?v=NBSAwdltlp0
 
 * 	COMPROBAR CONTRASTE de COLOR para MEJORAR LA ACCESIBILIDAD WEB
 https://www.youtube.com/watch?v=-RY3_o-_yQM
-
 
 ***
