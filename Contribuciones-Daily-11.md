@@ -26,7 +26,7 @@ Impedimentos: -
 ***
 
 * Peralta, Katerinne F.
-* Contribución:
+* Contribución: Agregue parte de la funcionalidad de la Activity MisAlarmas, la cual es la activación y desactivación del Switch de cada alarma. También agregue la accesibilidad a la Activity, basándome en el manual institucional del proyecto. Sigo investigando sobre, cuando se active una alarma se pase a otra Activity.
 * Link:
 
 ***
