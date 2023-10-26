@@ -3,8 +3,13 @@ Martes, 24 de Octubre
 ***
 
 * Donamaría, Julián
-* Contribución:
-* Link:
+
+Realizado: actualicé activities 2 y 3 de onboarding para adaptar a requisitos de accesibilidad. Agregué un video promocional para cumplir requerimiento de usar un recurso multimedia.
+
+A realizar: desarrollar una prueba automatizada con Selenium
+
+Impedimentos: -
+
 
 ***
 
