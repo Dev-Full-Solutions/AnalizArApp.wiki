@@ -1,4 +1,4 @@
-Martes, 17 de octubre
+Martes, 17 de Octubre
 
 ***
 
@@ -109,7 +109,5 @@ Estoy realizando actividades de mejoras, como cambios en botones (eliminar, modi
 Estoy generando un código más accesible en relación a texto, imágenes y botones.
 
 Además, me encuentro recabando información sobre la implementación de casos de pruebas, ya que mi próxima actividad, la cual ya me autoasigné es [#TK Implementación de Caso de Prueba para la función de login de Usuarios](https://github.com/Dev-Full-Solutions/AnalizArApp/issues/89)
-
-
 
 ***
