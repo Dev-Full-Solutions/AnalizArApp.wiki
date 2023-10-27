@@ -14,7 +14,9 @@ Impedimentos: -
 ***
 
 * Morales, Aníbal E.
-* Contribución:
+* Contribución: Terminando de ultimar detalles de la activity "Mi Cuenta". Se solucionaron los problemas de margenes.
+Finalmente pude emular en el telefono por lo que se me facilito el desarrollo y prueba de la activity.
+
 * Link:
 
 ***
