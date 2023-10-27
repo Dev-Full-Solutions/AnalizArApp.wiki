@@ -15,8 +15,8 @@ Impedimentos: -
 * Morales, Aníbal E.
 * Contribución: Me encuentro ultimando detalles de la activity "Mi Cuenta".
 * Se agrego el atributo ContentDescription a los titulos, subtitulos, campos y botones para ofrecer accesibilidad segun lo solicitado.
-*Se agrego boton de Cerrar Sesion con su respectiva funcionalidad.
-_El MVP de la activity MI CUENTA ya se encuentra en la rama develop del GitHub para ser revisado y aprobado por el equipo._
+* Se agrego boton de Cerrar Sesion con su respectiva funcionalidad.
+* _El MVP de la activity MI CUENTA ya se encuentra en la rama develop del GitHub para ser revisado y aprobado por el equipo._
  
 * Link:
 
