@@ -13,7 +13,7 @@ Impedimentos: -
 ***
 
 * Morales, Aníbal E.
-* Contribución:
+* Contribución: Me encuentro ultimando detalles de la activity "Mi Cuenta". 
 * Link:
 
 ***
