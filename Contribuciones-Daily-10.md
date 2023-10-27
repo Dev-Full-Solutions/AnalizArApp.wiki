@@ -32,6 +32,7 @@ Jueves, 19 de Octubre
 
 * Ponce de Leon, Diego A.
 * Contribución: 
+  * Se estuvo corrigiendo colores, tamaños de letra, etc con respecto a lo acordado en el Manual de Diseño y Accesibilidad en mis correspondientes activities
 * Link:
 
 ***
