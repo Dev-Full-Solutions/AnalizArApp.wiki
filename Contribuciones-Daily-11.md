@@ -35,6 +35,9 @@ Finalmente pude emular en el telefono por lo que se me facilito el desarrollo y 
 
 * Ponce de Leon, Diego A.
 * Contribución: 
+  * Agrego descripción a botones en mis correspondientes activities
+  * Agrego descripción a imágenes de los iconos en mis correspondientes activities
+  * Corrección de accesibilidad en mis correspondientes activities
 * Link:
 
 ***
