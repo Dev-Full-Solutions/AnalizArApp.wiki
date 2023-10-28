@@ -29,7 +29,7 @@ Impedimentos: -
 ***
 
 * Peralta, Katerinne F.
-* Contribución:
+* Contribución: Agrege a la Activity "Mis Alarmas 1", tarjetas dinamicas , las cuales cada una va a representar una alarma nueva creada, tambien incorpore un scroll para que la pantalla, a medida que se van agregando las alarmas se pueda ir haciendo scroll. Se ubico el boton "+" fijo debajo de las alarmas. La funcionalidad de la dicha Activity esta completa. 
 * Link:
 
 ***
