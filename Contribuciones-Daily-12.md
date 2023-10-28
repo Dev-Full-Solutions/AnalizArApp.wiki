@@ -36,6 +36,9 @@ Impedimentos: -
 
 * Ponce de Leon, Diego A.
 * Contribución: 
+  * Realicé correcciones en mis issues de GitHub
+  * Colaboré en la Retrospective del Sprint 2
+  * Instalé el software necesario para mi colaboración en el video demo
 * Link:
 
 ***
