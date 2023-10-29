@@ -39,6 +39,8 @@ Impedimentos: -
   * Realicé correcciones en mis issues de GitHub
   * Colaboré en la Retrospective del Sprint 2
   * Instalé el software necesario para mi colaboración en el video demo
+  * Realicé el video correspondiente
+  * Corregí navegabilidad del botón atrás en activity Login
 * Link:
 
 ***
