@@ -18,7 +18,9 @@ Nuestra bitácora se actualiza constantemente para ofrecer información actualiz
 - [Contribuciones Daily 07](contribuciones-daily-07)  
 - [Contribuciones Daily 08](contribuciones-daily-08)  
 - [Contribuciones Daily 09](contribuciones-daily-09)  
-- [Contribuciones Daily 10](contribuciones-daily-10)  
+- [Contribuciones Daily 10](contribuciones-daily-10)
+- [Contribuciones Daily 11](contribuciones-daily-11)
+- [Contribuciones Daily 12](contribuciones-daily-12)
 
 
 
