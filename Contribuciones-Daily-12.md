@@ -56,7 +56,7 @@ Impedimentos: -
 ***
 
 * Velázquez, Noemí A.
-* Contribución: 
+* Contribución: Mejora de la presentacion grafica mostrando datos en eje x, mostrando un linechart en consumos mensuales en vez de batchart.
 * Link:
 
 ***
