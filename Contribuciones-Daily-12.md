@@ -64,7 +64,21 @@ Impedimentos: -
 ***
 
 * Zalazar, María N.
-* Contribución: 
+* Contribución: Finalicé el trabajo en las activities que tenía asignadas: 
+(#US47) y (#US48)
+En ambos casos, cerré actividad (ubicándola en Done en el tablero Kanban) tras completar todas las tasks y criterios de aceptación, entre ellos, subir el código al repositorio remoto.
+
+Realicé mi contribución en relación a las dos activities en las que trabajé, aportando material audiovisual para el video demo final del producto. 
+
+Comencé la revisión de documentación para evaluar lo que debía ser tenido en cuenta para iniciar con un trabajo colaborativo de actualización tanto de GitHub como del documento IEEE830. Asimismo modifiqué algunas issues del project para comenzar con la labor de optimización.
+
+Para llevar adelante un control ordenado redacté este listado de tareas a realizar: https://docs.google.com/document/d/1Xxsn0St-QKZf6CTHcCNjSnM30akJzRBH/edit
+
+Ahora me encuentro trabajando en la revisión de la documentación junto a mis compañeros Peralta y Pozzo.
+
+Participé en la retrospectiva del Sprint 2.
+
+
 * Link:
 
 ***
