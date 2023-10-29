@@ -63,7 +63,7 @@ Finalmente pude emular en el telefono por lo que se me facilito el desarrollo y 
 ***
 
 * Velázquez, Noemí A.
-* Contribución: 
+* Contribución: Desarrollo de activity Mis Consumos, generacion de tablas de base de datos segun lo planteado en modelo relacional, generar registros en tabla consumos para prueba. 
 * Link:
 
 ***
