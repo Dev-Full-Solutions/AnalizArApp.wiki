@@ -69,7 +69,12 @@ Finalmente pude emular en el telefono por lo que se me facilito el desarrollo y 
 ***
 
 * Zalazar, María N.
-* Contribución: 
+* Finalizando las modificaciones desde  mi rama local de las activities "Main" y "Onboarding1" para poder subirlas al repositorio remoto.
+Trabajando en optimizar la accesibilidad de las pantallas para darlas por finalizadas.
+  Redactando los nuevos criterios de aceptación para ambas activities.
+  Comencé a investigar sobre la TK a la que estamos asignados todo el equipo para saber cómo debo abordar mi parte del armado del video demo.
+  Di por finalizada mi actividad de testing en la cual había estado trabajado durante la semana (documentación detallada de los casos de prueba para testear la funcionalidad de login, elección de la técnica, etc.) debido al cambio que se solicitó desde el área docente. Ya había realizado pruebas preliminares y me encontraba en condiciones para llevar a a la práctica el primer caso de prueba.
+
 * Link:
 
 ***
