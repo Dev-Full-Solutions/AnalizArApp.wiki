@@ -52,7 +52,11 @@ Impedimentos: -
 ***
 
 * Rodríguez, Laura C.
-* Contribución:
+* Contribución: -Implementacion de la accesibilidad en la #US40.
+                -Se agrego boton de salir de dicha pagina.
+                - Complete las Deily correspondiente.
+                - Cerre la issus y la tk que tenia asignada. 
+                - Aplique las Normas APA al IEEE830.
 * Link:
 
 ***
