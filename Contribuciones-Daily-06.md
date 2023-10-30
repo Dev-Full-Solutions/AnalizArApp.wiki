@@ -15,7 +15,7 @@ Viernes, 06 de octubre
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Continuo investigando acerca de SQLite y como lograr que los datos esten disponibles entre activities. 
 * Link:
 
 ***
