@@ -22,7 +22,7 @@ Finalmente pude emular en el telefono por lo que se me facilito el desarrollo y 
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Cree las clases para modelar usuario y alarmas, cree los servicios que alamcenan los metodos para interactuar con ambas bases de datos.
 * Link:
 
 ***
