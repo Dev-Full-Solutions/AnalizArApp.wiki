@@ -23,7 +23,8 @@ Impedimentos: -
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Cree una clase global que extiende de aplicacion para solucionar el problema de instanciar una base de datos en cada activity. Ayude a mis compañeros con los metodos necesarios para obtener y guardar datos tanto de alarmas como de usuarios, en activities misAlarmas, miCuenta y contacto.
+Complete la logica para que la app distinga entre alarmas nuevas y edicion de alarmas existentes, usando el metodo putExtra de Intent. 
 * Link:
 
 ***
