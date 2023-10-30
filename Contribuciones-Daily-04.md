@@ -15,7 +15,7 @@ Jueves, 28 de septiembre
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Creacion de mi rama personal, estoy investigando acerca de la persistencia de datos y metodos de logueo.
 * Link:
 
 ***
