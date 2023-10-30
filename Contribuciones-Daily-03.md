@@ -14,7 +14,7 @@ Martes, 26 de Septiembre
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Creacion de la activity AlarmasConfiguracion
 * Link:
 
 ***
