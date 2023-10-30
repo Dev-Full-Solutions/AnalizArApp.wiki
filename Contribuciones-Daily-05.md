@@ -15,7 +15,7 @@ Sábado, 30 de Septiembre
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Trabajando con Noe Velazquez en las bases de datos y los archivos SQLite para ver consumos y alarmas.
 * Link:
 
 ***
