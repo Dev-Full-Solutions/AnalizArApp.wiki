@@ -1,4 +1,4 @@
-Prueba automatizada: [archivo .side](https://drive.google.com/uc?export=download&id=1m8cd3ynt5s3pmaJYYS0bHgISAz-x1SwU)
+Prueba automatizada: [archivo .side](https://drive.google.com/uc?export=download&id=1z-iyJuzsXUpbf6AD0x0-QTF3w5yT1Ll2)
 
 Los casos de prueba correspondientes a la aplicación AnalizArApp se pueden encontrar en el siguiente enlace:
 
