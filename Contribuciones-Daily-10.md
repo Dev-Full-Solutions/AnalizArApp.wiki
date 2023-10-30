@@ -19,7 +19,7 @@ Jueves, 19 de Octubre
 ***
 
 * Morales, Christopher
-* Contribución:
+* Contribución: Cree la clase estatica usuarioGlobal como un singleton para que se instancie en el login y quede disponible para obtener los datos de usuario en toda la aplicacion.
 * Link:
 
 ***
