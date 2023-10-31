@@ -2,11 +2,17 @@ En este apartado nos proponemos reunir todos aquellos enlaces del proyecto móvi
 
 ## Sprint 0
 
+Fase de análisis y diseño del proyecto de desarrollo de software para nuestra aplicación móvil.
+* Se definieron los requerimientos funcionales y no funcionales
+* Se plantearon las historias de usuario #USxx y las tareas dependientes de ellas #TK
 
 ## Sprint 1
 
 Demo del producto de nuestra aplicación móvil en formato de video:
 * https://www.youtube.com/watch?v=yKNvl9248SM
+
+Planificación de 3 casos de prueba para nuestro proyecto:
+* https://docs.google.com/document/d/1pUn-RYDYQ5gunsBtmdUN6KGJ8101M2fw/edit?usp=drive_link&ouid=111066166545247340736&rtpof=true&sd=true
 
 ## Sprint 2
 
