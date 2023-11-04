@@ -68,6 +68,14 @@ https://ideaboardz.com/for/Retrospective%20Sprint%200/5053971
 https://ideaboardz.com/for/Retrospectiva%20sprint%201/5079628
 ***
 
+## Sprint Planning 2
+
+**Fecha**:  07/10/2023
+
+https://docs.google.com/document/d/1yDS74I8J0SQsLKlDUduT311Exqao1WuF-z6ArzNkEXI/edit#heading=h.hhevn0icya3z
+
+***
+
 ## Retrospectiva Sprint 2
 
 **Fecha**:  29/10/2023
